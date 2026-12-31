@@ -1,0 +1,62 @@
+[
+  {
+    "name": "v0.5.2-idock-preview.1",
+    "zipball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/zipball/refs/tags/v0.5.2-idock-preview.1",
+    "tarball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/tarball/refs/tags/v0.5.2-idock-preview.1",
+    "commit": {
+      "sha": "c24c889a7e86a63297b3b138c0bcddb502ccd3d5",
+      "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/c24c889a7e86a63297b3b138c0bcddb502ccd3d5"
+    },
+    "node_id": "REF_kwDOUZEBi9oAIHJlZnMvdGFncy92MC41LjItaWRvY2stcHJldmlldy4x"
+  },
+  {
+    "name": "v0.5.1-idock-preview.1",
+    "zipball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/zipball/refs/tags/v0.5.1-idock-preview.1",
+    "tarball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/tarball/refs/tags/v0.5.1-idock-preview.1",
+    "commit": {
+      "sha": "8afd677c218b8ba2e8d4821b76e90590a60266b6",
+      "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/8afd677c218b8ba2e8d4821b76e90590a60266b6"
+    },
+    "node_id": "REF_kwDOUZEBi9oAIHJlZnMvdGFncy92MC41LjEtaWRvY2stcHJldmlldy4x"
+  },
+  {
+    "name": "v0.5.0-idock-preview.1",
+    "zipball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/zipball/refs/tags/v0.5.0-idock-preview.1",
+    "tarball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/tarball/refs/tags/v0.5.0-idock-preview.1",
+    "commit": {
+      "sha": "85ee45f0d7080f87caa6e8eaf467be2c12e84b12",
+      "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/85ee45f0d7080f87caa6e8eaf467be2c12e84b12"
+    },
+    "node_id": "REF_kwDOUZEBi9oAIHJlZnMvdGFncy92MC41LjAtaWRvY2stcHJldmlldy4x"
+  },
+  {
+    "name": "v0.4.2-codex-preview.1",
+    "zipball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/zipball/refs/tags/v0.4.2-codex-preview.1",
+    "tarball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/tarball/refs/tags/v0.4.2-codex-preview.1",
+    "commit": {
+      "sha": "83646750874e603ddc5f0c108dd7bad349f3f850",
+      "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/83646750874e603ddc5f0c108dd7bad349f3f850"
+    },
+    "node_id": "REF_kwDOUZEBi9oAIHJlZnMvdGFncy92MC40LjItY29kZXgtcHJldmlldy4x"
+  },
+  {
+    "name": "v0.4.1-codex-preview.1",
+    "zipball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/zipball/refs/tags/v0.4.1-codex-preview.1",
+    "tarball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/tarball/refs/tags/v0.4.1-codex-preview.1",
+    "commit": {
+      "sha": "6cc50e66c523f732dcd2bd0848ef4722b31be353",
+      "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/6cc50e66c523f732dcd2bd0848ef4722b31be353"
+    },
+    "node_id": "REF_kwDOUZEBi9oAIHJlZnMvdGFncy92MC40LjEtY29kZXgtcHJldmlldy4x"
+  },
+  {
+    "name": "v0.4.0-codex-preview.1",
+    "zipball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/zipball/refs/tags/v0.4.0-codex-preview.1",
+    "tarball_url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/tarball/refs/tags/v0.4.0-codex-preview.1",
+    "commit": {
+      "sha": "7532691e1de8e4bf8c06c84010c139a61b16769f",
+      "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/7532691e1de8e4bf8c06c84010c139a61b16769f"
+    },
+    "node_id": "REF_kwDOUZEBi9oAIHJlZnMvdGFncy92MC40LjAtY29kZXgtcHJldmlldy4x"
+  }
+]

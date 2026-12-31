@@ -1,0 +1,22 @@
+{
+  "upstream_default_branch": "main",
+  "upstream_description": "原生 macOS 个人通信中心：基于 CellDock，支持 Codex 实时语音电话、短信、蜂窝网络与 Apple Liquid Glass 界面。",
+  "upstream_license": "NOASSERTION",
+  "threads": 4,
+  "issues": 0,
+  "pull_requests": 4,
+  "forks": 0,
+  "upstream_commit": "677b9ac3527db0e0d5a8ba95d6180cb95cc5c958",
+  "commits": 25,
+  "branches": 5,
+  "tags": 6,
+  "pr_git_refs": 8,
+  "external_urls": 339,
+  "attachments_downloaded": 48,
+  "attachment_failures": 12,
+  "generated_at": "2026-12-31T20:05:09.237647+00:00",
+  "release_tag": "mirror-archive-20270101-040057",
+  "release_url": "https://github.com/Xihuan520/iDock-Pro-Max/releases/tag/mirror-archive-20270101-040057",
+  "failures": 12,
+  "final_target_sha": null
+}

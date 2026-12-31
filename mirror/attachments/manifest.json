@@ -1,0 +1,642 @@
+[
+  {
+    "url": "https://aomediacodec.github.io/av1-spec/av1-spec.pdf#page=39",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/codecs/av1/obu/obu.go"
+    ],
+    "local_path": "mirror/attachments/e3d41bf56239fdac.pdf",
+    "ok": true,
+    "status": 200,
+    "size": 3824058,
+    "sha256": "ec44e9fc42c4e5851faa879a1818dcb9014d834bbdd9420ccca7dcea05a3abe9"
+  },
+  {
+    "url": "https://aomediacodec.github.io/av1-spec/av1-spec.pdf#page=40",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/codecs/av1/obu/obu.go"
+    ],
+    "local_path": "mirror/attachments/af2ab1b00e64b75f.pdf",
+    "ok": true,
+    "status": 200,
+    "size": 3824058,
+    "sha256": "ec44e9fc42c4e5851faa879a1818dcb9014d834bbdd9420ccca7dcea05a3abe9"
+  },
+  {
+    "url": "https://auroraevernet.ru/upload/iblock/f57/xkjhy4olve0k1n8e0z43hq4nk5h604d2.pdf",
+    "sources": [
+      "docs/THIRD_PARTY_NOTICES.md"
+    ],
+    "local_path": "mirror/attachments/4d8ff8fb41896f53.pdf",
+    "ok": true,
+    "status": 200,
+    "size": 421107,
+    "sha256": "87fcff3b49f4d550b1770b420a2c15138a99c354b7cbad985601a77d25041a34"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/logging/branch/master/graph/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "local_path": "mirror/attachments/67156d2621f94109.svg",
+    "ok": true,
+    "status": 200,
+    "size": 2274,
+    "sha256": "402c4b522d5d3542b450408ddda34ff837b88597bd199f93e0de3007d96931e1"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/rtcp/branch/master/graph/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "local_path": "mirror/attachments/689b508eb4410603.svg",
+    "ok": true,
+    "status": 200,
+    "size": 2274,
+    "sha256": "cd356583824d7a805ff464efd5cdf7552bfb2a684a7a2fdd73400545188bb51b"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/rtp/branch/master/graph/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "local_path": "mirror/attachments/897e91772b246b72.svg",
+    "ok": true,
+    "status": 200,
+    "size": 2274,
+    "sha256": "ffe1f138a3d120dbb7cfe0c7ecb46973235af43dfa36ef8a303650881eac99ae"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/srtp/branch/master/graph/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "local_path": "mirror/attachments/3f0f32fd3a7a6cf7.svg",
+    "ok": true,
+    "status": 200,
+    "size": 2274,
+    "sha256": "f5ecd49ba9b82aa26daba1ffac484ab5e1c50da4148c4e4a9fe424b6d481ee78"
+  },
+  {
+    "url": "https://curl.se/windows/dl-$CURL_VERSION/curl-$CURL_VERSION-win64-mingw.zip",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/functions.sh"
+    ],
+    "local_path": "mirror/attachments/0671a485ee53418b.zip",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://curl.se/windows/dl-$CURL_VERSION/curl-$CURL_VERSION-win64a-mingw.zip",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/functions.sh"
+    ],
+    "local_path": "mirror/attachments/8c636dbe5daba090.zip",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://dl.google.com/go/go${GO_VERSION}.linux-amd64.tar.gz",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml"
+    ],
+    "local_path": "mirror/attachments/21151766021ca96f.gz",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://docs.renovatebot.com/renovate-schema.json",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/renovate.json",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/renovate.json",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/renovate.json",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/renovate.json"
+    ],
+    "local_path": "mirror/attachments/279adae7509dfda0.json",
+    "ok": true,
+    "status": 200,
+    "size": 2415312,
+    "sha256": "cb5a5697264b7f37e115cf40c11f285badbff8bc4fd9b3caa7387a1636c039fb"
+  },
+  {
+    "url": "https://github.com/gobwas/ws/workflows/CI/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/README.md"
+    ],
+    "local_path": "mirror/attachments/01bd506b46377ab2.svg",
+    "ok": true,
+    "status": 200,
+    "size": 2263,
+    "sha256": "ad5834178f7599af9fdda11629d49cae07f2997beec49821b2920eff5bfd50e7"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.0-codex-preview.1/CellDock-Codex-0.4.0-107-arm64.zip",
+    "sources": [
+      "release:v0.4.0-codex-preview.1:CellDock-Codex-0.4.0-107-arm64.zip"
+    ],
+    "local_path": "mirror/attachments/2fcf788c69ea90d0.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14792859,
+    "sha256": "52c5e0963093194963e4c50fb9f81df7ea6bf1e3f50c7a509ef4d213c31eb033"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.0-codex-preview.1/CellDock-Codex-0.4.0-107-arm64.zip.sha256",
+    "sources": [
+      "release:v0.4.0-codex-preview.1:CellDock-Codex-0.4.0-107-arm64.zip.sha256"
+    ],
+    "local_path": "mirror/attachments/cac109232522007a.sha256",
+    "ok": true,
+    "status": 200,
+    "size": 101,
+    "sha256": "89349f1fabe6c22e4f217085440955b457401124c26696a8d9e035ef7f80c8b3"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.1-codex-preview.1/CellDock-Codex-0.4.1-108-arm64.zip",
+    "sources": [
+      "release:v0.4.1-codex-preview.1:CellDock-Codex-0.4.1-108-arm64.zip"
+    ],
+    "local_path": "mirror/attachments/02ac2fa693a98f4e.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14860631,
+    "sha256": "863f2417b2e20388df696a431cda83ec0e2065cd33b8220e7e70762e6b11410f"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.1-codex-preview.1/CellDock-Codex-0.4.1-108-arm64.zip.sha256",
+    "sources": [
+      "release:v0.4.1-codex-preview.1:CellDock-Codex-0.4.1-108-arm64.zip.sha256"
+    ],
+    "local_path": "mirror/attachments/4cf5323e53347901.sha256",
+    "ok": true,
+    "status": 200,
+    "size": 101,
+    "sha256": "57eacdd937d2de2fa681e4cc75b9dd763d8e4f989340bde1b689ad8d1fa67f45"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.2-codex-preview.1/CellDock-Codex-0.4.2-109-arm64.zip",
+    "sources": [
+      "release:v0.4.2-codex-preview.1:CellDock-Codex-0.4.2-109-arm64.zip"
+    ],
+    "local_path": "mirror/attachments/a885f37e26885564.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14876021,
+    "sha256": "da7d19514b31a69a0cb3c99d977d4653cbe8b06d6bb19da7ae3e9dd7548cd339"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.2-codex-preview.1/CellDock-Codex-0.4.2-109-arm64.zip.sha256",
+    "sources": [
+      "release:v0.4.2-codex-preview.1:CellDock-Codex-0.4.2-109-arm64.zip.sha256"
+    ],
+    "local_path": "mirror/attachments/c65da3c451d05691.sha256",
+    "ok": true,
+    "status": 200,
+    "size": 101,
+    "sha256": "07e18ddbbb35d295252e99b76ba802838baa819b30b1651ad19e97722e0ec5bb"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.5.0-idock-preview.1/iDock-Pro-Max-0.5.0-114-arm64.zip",
+    "sources": [
+      "release:v0.5.0-idock-preview.1:iDock-Pro-Max-0.5.0-114-arm64.zip"
+    ],
+    "local_path": "mirror/attachments/027b3b178694c11d.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14368064,
+    "sha256": "3298e168f6b50f256d008dea1aeff4f0b1abe4c942bb54dff6772806d325f7ed"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.5.1-idock-preview.1/iDock-Pro-Max-0.5.1-115-arm64.zip",
+    "sources": [
+      "release:v0.5.1-idock-preview.1:iDock-Pro-Max-0.5.1-115-arm64.zip"
+    ],
+    "local_path": "mirror/attachments/ca56605e482ac81a.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14328295,
+    "sha256": "1c5f01b12e0fe5afcba3bd64ea583fa60e84ce5cd7c0c37ce5445f5d740b093d"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.5.2-idock-preview.1/iDock-Pro-Max-0.5.2-123-arm64.zip",
+    "sources": [
+      "release:v0.5.2-idock-preview.1:iDock-Pro-Max-0.5.2-123-arm64.zip"
+    ],
+    "local_path": "mirror/attachments/540d8d391897d378.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14337022,
+    "sha256": "694440aae33710c04de256510f492405f95c4f5840b0304bcf26f9901790f674"
+  },
+  {
+    "url": "https://img.shields.io/badge/License-MIT-yellow.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "local_path": "mirror/attachments/7a4eb7dde90b3c6e.svg",
+    "ok": true,
+    "status": 200,
+    "size": 1275,
+    "sha256": "db531ea522213924b8a97c16fa0921d9bfa1fcfa1bba0498812c912b937dbf17"
+  },
+  {
+    "url": "https://img.shields.io/badge/follow-us%20on%20bluesky-gray.svg?longCache=true&logo=bluesky&colorB=brightblue",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "local_path": "mirror/attachments/ca19110806631dbc.svg",
+    "ok": true,
+    "status": 200,
+    "size": 2176,
+    "sha256": "bb9030b8a6e191a2d67cb23d6d1153cac7df0bede4e3605d6292696b301731f1"
+  },
+  {
+    "url": "https://img.shields.io/badge/join-us%20on%20discord-gray.svg?longCache=true&logo=discord&colorB=brightblue",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "local_path": "mirror/attachments/54f0b5c6c8e25887.svg",
+    "ok": true,
+    "status": 200,
+    "size": 3239,
+    "sha256": "e2a0218678d5d6feaa95ae92d3bf9920842954c5e4a18cf944aed39b74448085"
+  },
+  {
+    "url": "https://img.shields.io/badge/pion-logging-gray.svg?longCache=true&colorB=brightgreen",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "local_path": "mirror/attachments/48f3350e727a2547.svg",
+    "ok": true,
+    "status": 200,
+    "size": 1277,
+    "sha256": "b4ae35ad5ac92412bb068b685f4d9219e594383bc177559c96ff7c26af898e4e"
+  },
+  {
+    "url": "https://img.shields.io/badge/pion-rtcp-gray.svg?longCache=true&colorB=brightgreen",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "local_path": "mirror/attachments/2012d50c4a48d737.svg",
+    "ok": true,
+    "status": 200,
+    "size": 1262,
+    "sha256": "5be3c5b2e03da324710c65a1fb2ea0f53a9b8674b737ccf115a22e19961a81db"
+  },
+  {
+    "url": "https://img.shields.io/badge/pion-rtp-gray.svg?longCache=true&colorB=brightgreen",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "local_path": "mirror/attachments/d79c7997e7073268.svg",
+    "ok": true,
+    "status": 200,
+    "size": 1257,
+    "sha256": "87a38cdcb829aeb454a6f45ce9ce9bd56c72c08ed5656cbd78722674b35d16f6"
+  },
+  {
+    "url": "https://img.shields.io/badge/pion-srtp-gray.svg?longCache=true&colorB=brightgreen",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "local_path": "mirror/attachments/87c3600048c4e166.svg",
+    "ok": true,
+    "status": 200,
+    "size": 1262,
+    "sha256": "2194a9dcf05679cc6568ac38d85b8aba617acf5965c41406c679881a24348612"
+  },
+  {
+    "url": "https://img.shields.io/github/actions/workflow/status/pion/logging/test.yaml",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "local_path": "mirror/attachments/051ff1114146333a.yaml",
+    "ok": true,
+    "status": 200,
+    "size": 1282,
+    "sha256": "c69e0ecbe7d90430018744b068de7daff0bb496c38e4fc26361366d75cb69f65"
+  },
+  {
+    "url": "https://img.shields.io/github/actions/workflow/status/pion/rtcp/test.yaml",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "local_path": "mirror/attachments/dcc0527cf57f520b.yaml",
+    "ok": true,
+    "status": 200,
+    "size": 1282,
+    "sha256": "c69e0ecbe7d90430018744b068de7daff0bb496c38e4fc26361366d75cb69f65"
+  },
+  {
+    "url": "https://img.shields.io/github/actions/workflow/status/pion/rtp/test.yaml",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "local_path": "mirror/attachments/270ea42e455f41bb.yaml",
+    "ok": true,
+    "status": 200,
+    "size": 1282,
+    "sha256": "c69e0ecbe7d90430018744b068de7daff0bb496c38e4fc26361366d75cb69f65"
+  },
+  {
+    "url": "https://img.shields.io/github/actions/workflow/status/pion/srtp/test.yaml",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "local_path": "mirror/attachments/e2f49f1f67a83cb0.yaml",
+    "ok": true,
+    "status": 200,
+    "size": 1285,
+    "sha256": "fa13f7c3cac1295784ccd11d9e3bb2fdd2cd01bd7b3d48003b4aa78cc50c8782"
+  },
+  {
+    "url": "https://launchpad.net/ubuntu/+archive/primary/+files/gir1.2-qmi-1.0_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "local_path": "mirror/attachments/f0bfe32b71a0b4b7.deb",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib-dev_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "local_path": "mirror/attachments/9e23f03d3c4676fd.deb",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib5_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "local_path": "mirror/attachments/6a58df2cba50d1cd.deb",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-proxy_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "local_path": "mirror/attachments/5dd37a53a71f8951.deb",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-utils_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "local_path": "mirror/attachments/85fc9d20c56a9742.deb",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://pkg.go.dev/badge/github.com/google/uuid.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/README.md"
+    ],
+    "local_path": "mirror/attachments/fc624215b10fef3e.svg",
+    "ok": true,
+    "status": 200,
+    "size": 6451,
+    "sha256": "31c8a8bd3856d8d102e5559491a8a7e6973208ecb3ce389ea581983c11c8e5e9"
+  },
+  {
+    "url": "https://pkg.go.dev/badge/github.com/pion/logging.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "local_path": "mirror/attachments/26942b6bf2de57ec.svg",
+    "ok": true,
+    "status": 200,
+    "size": 6451,
+    "sha256": "31c8a8bd3856d8d102e5559491a8a7e6973208ecb3ce389ea581983c11c8e5e9"
+  },
+  {
+    "url": "https://pkg.go.dev/badge/github.com/pion/rtcp.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "local_path": "mirror/attachments/ac35f930fac3e31e.svg",
+    "ok": true,
+    "status": 200,
+    "size": 6451,
+    "sha256": "31c8a8bd3856d8d102e5559491a8a7e6973208ecb3ce389ea581983c11c8e5e9"
+  },
+  {
+    "url": "https://pkg.go.dev/badge/github.com/pion/rtp.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "local_path": "mirror/attachments/3928e1387b153581.svg",
+    "ok": true,
+    "status": 200,
+    "size": 6451,
+    "sha256": "31c8a8bd3856d8d102e5559491a8a7e6973208ecb3ce389ea581983c11c8e5e9"
+  },
+  {
+    "url": "https://pkg.go.dev/badge/github.com/pion/srtp.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "local_path": "mirror/attachments/2d2a9d4ecc64bab7.svg",
+    "ok": true,
+    "status": 200,
+    "size": 6451,
+    "sha256": "31c8a8bd3856d8d102e5559491a8a7e6973208ecb3ce389ea581983c11c8e5e9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml"
+    ],
+    "local_path": "mirror/attachments/ff6282528ef2fd7e.sh",
+    "ok": true,
+    "status": 200,
+    "size": 11589,
+    "sha256": "9e99d38f3213411a1b6175e5b535c72e37c7ed42ccf251d331385a3f97b695e7"
+  },
+  {
+    "url": "https://sourcegraph.com/github.com/pion/rtcp/-/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "local_path": "mirror/attachments/4642a7d2688149f9.svg",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://sourcegraph.com/github.com/pion/rtp/-/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "local_path": "mirror/attachments/24849059281a8789.svg",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://sourcegraph.com/github.com/pion/srtp/-/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "local_path": "mirror/attachments/00667d34247e9e85.svg",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://travis-ci.org/gobwas/httphead.svg?branch=master",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/README.md"
+    ],
+    "local_path": "mirror/attachments/6d569599af8ba43e.svg",
+    "ok": true,
+    "status": 200,
+    "size": 730,
+    "sha256": "4eb903681f04f8d1fa42710f2fc7d5c7df6f1e0aced01eb40a8a7870eba17024"
+  },
+  {
+    "url": "https://vowifi-go.invalid/schemas/tracefixture-transcript-v1.json",
+    "sources": [
+      "ThirdParty/vowifi-go/internal/tracefixture/transcript.go"
+    ],
+    "local_path": "mirror/attachments/1bc35373ed009ff9.json",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://www.gsma.com/esim/wp-content/uploads/2023/02/SGP.02-v4.3.pdf",
+    "sources": [
+      "docs/ISDR_AID_SOURCES.md"
+    ],
+    "local_path": "mirror/attachments/a3a90d50f8c534a8.pdf",
+    "ok": true,
+    "status": 200,
+    "size": 6789356,
+    "sha256": "cf232d1993ea83e3e99939f95ba9c163cd1c3cedfe463030e93ce662cb92a777"
+  },
+  {
+    "url": "https://www.gsma.com/solutions-and-impact/technologies/esim/wp-content/uploads/2020/06/SGP.22-v2.2.2.pdf",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/README.md",
+      "Sources/CEuiccCore/Vendor/lpac/docs/DEVELOPERS.md"
+    ],
+    "local_path": "mirror/attachments/65e8b046c5e5062f.pdf",
+    "ok": true,
+    "status": 200,
+    "size": 3983031,
+    "sha256": "e0022da461cfb7746617b278026fd67449afbd624157ae2c1b2598a4cbf7f0c1"
+  },
+  {
+    "url": "https://www.kernel.org/doc/Documentation/networking/can.txt",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "local_path": "mirror/attachments/ecc92c02c9b0c87e.txt",
+    "ok": true,
+    "status": 200,
+    "size": 57471,
+    "sha256": "0985f2505b5031589010e96298e85ea175675c43660233d583c52bbf1e20f107"
+  },
+  {
+    "tag": "v0.5.2-idock-preview.1",
+    "name": "iDock-Pro-Max-0.5.2-123-arm64.zip",
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.5.2-idock-preview.1/iDock-Pro-Max-0.5.2-123-arm64.zip",
+    "local_path": "mirror/attachments/releases/v0.5.2-idock-preview.1/iDock-Pro-Max-0.5.2-123-arm64.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14337022,
+    "sha256": "694440aae33710c04de256510f492405f95c4f5840b0304bcf26f9901790f674"
+  },
+  {
+    "tag": "v0.5.1-idock-preview.1",
+    "name": "iDock-Pro-Max-0.5.1-115-arm64.zip",
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.5.1-idock-preview.1/iDock-Pro-Max-0.5.1-115-arm64.zip",
+    "local_path": "mirror/attachments/releases/v0.5.1-idock-preview.1/iDock-Pro-Max-0.5.1-115-arm64.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14328295,
+    "sha256": "1c5f01b12e0fe5afcba3bd64ea583fa60e84ce5cd7c0c37ce5445f5d740b093d"
+  },
+  {
+    "tag": "v0.5.0-idock-preview.1",
+    "name": "iDock-Pro-Max-0.5.0-114-arm64.zip",
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.5.0-idock-preview.1/iDock-Pro-Max-0.5.0-114-arm64.zip",
+    "local_path": "mirror/attachments/releases/v0.5.0-idock-preview.1/iDock-Pro-Max-0.5.0-114-arm64.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14368064,
+    "sha256": "3298e168f6b50f256d008dea1aeff4f0b1abe4c942bb54dff6772806d325f7ed"
+  },
+  {
+    "tag": "v0.4.2-codex-preview.1",
+    "name": "CellDock-Codex-0.4.2-109-arm64.zip",
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.2-codex-preview.1/CellDock-Codex-0.4.2-109-arm64.zip",
+    "local_path": "mirror/attachments/releases/v0.4.2-codex-preview.1/CellDock-Codex-0.4.2-109-arm64.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14876021,
+    "sha256": "da7d19514b31a69a0cb3c99d977d4653cbe8b06d6bb19da7ae3e9dd7548cd339"
+  },
+  {
+    "tag": "v0.4.2-codex-preview.1",
+    "name": "CellDock-Codex-0.4.2-109-arm64.zip.sha256",
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.2-codex-preview.1/CellDock-Codex-0.4.2-109-arm64.zip.sha256",
+    "local_path": "mirror/attachments/releases/v0.4.2-codex-preview.1/CellDock-Codex-0.4.2-109-arm64.zip.sha256",
+    "ok": true,
+    "status": 200,
+    "size": 101,
+    "sha256": "07e18ddbbb35d295252e99b76ba802838baa819b30b1651ad19e97722e0ec5bb"
+  },
+  {
+    "tag": "v0.4.1-codex-preview.1",
+    "name": "CellDock-Codex-0.4.1-108-arm64.zip",
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.1-codex-preview.1/CellDock-Codex-0.4.1-108-arm64.zip",
+    "local_path": "mirror/attachments/releases/v0.4.1-codex-preview.1/CellDock-Codex-0.4.1-108-arm64.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14860631,
+    "sha256": "863f2417b2e20388df696a431cda83ec0e2065cd33b8220e7e70762e6b11410f"
+  },
+  {
+    "tag": "v0.4.1-codex-preview.1",
+    "name": "CellDock-Codex-0.4.1-108-arm64.zip.sha256",
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.1-codex-preview.1/CellDock-Codex-0.4.1-108-arm64.zip.sha256",
+    "local_path": "mirror/attachments/releases/v0.4.1-codex-preview.1/CellDock-Codex-0.4.1-108-arm64.zip.sha256",
+    "ok": true,
+    "status": 200,
+    "size": 101,
+    "sha256": "57eacdd937d2de2fa681e4cc75b9dd763d8e4f989340bde1b689ad8d1fa67f45"
+  },
+  {
+    "tag": "v0.4.0-codex-preview.1",
+    "name": "CellDock-Codex-0.4.0-107-arm64.zip",
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.0-codex-preview.1/CellDock-Codex-0.4.0-107-arm64.zip",
+    "local_path": "mirror/attachments/releases/v0.4.0-codex-preview.1/CellDock-Codex-0.4.0-107-arm64.zip",
+    "ok": true,
+    "status": 200,
+    "size": 14792859,
+    "sha256": "52c5e0963093194963e4c50fb9f81df7ea6bf1e3f50c7a509ef4d213c31eb033"
+  },
+  {
+    "tag": "v0.4.0-codex-preview.1",
+    "name": "CellDock-Codex-0.4.0-107-arm64.zip.sha256",
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.0-codex-preview.1/CellDock-Codex-0.4.0-107-arm64.zip.sha256",
+    "local_path": "mirror/attachments/releases/v0.4.0-codex-preview.1/CellDock-Codex-0.4.0-107-arm64.zip.sha256",
+    "ok": true,
+    "status": 200,
+    "size": 101,
+    "sha256": "89349f1fabe6c22e4f217085440955b457401124c26696a8d9e035ef7f80c8b3"
+  }
+]

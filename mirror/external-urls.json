@@ -1,0 +1,3231 @@
+[
+  {
+    "url": "http://127.0.0.1:8767/rpc",
+    "sources": [
+      "scripts/codex_phone.py"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "127.0.0.1:8767"
+  },
+  {
+    "url": "http://bjoern.hoehrmann.de/utf-8/decoder/dfa/",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/wsutil/utf8.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "bjoern.hoehrmann.de"
+  },
+  {
+    "url": "http://cvsweb.netbsd.org/bsdweb.cgi/~checkout~/src/sys/kern/syscalls.master",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/mkall.sh",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_netbsd_386.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_netbsd_amd64.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_netbsd_arm.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_netbsd_arm64.go"
+    ],
+    "likely_asset": false,
+    "extension": ".master",
+    "host": "cvsweb.netbsd.org"
+  },
+  {
+    "url": "http://fsf.org/",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/LICENSES/AGPL-3.0-only.txt"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "fsf.org"
+  },
+  {
+    "url": "http://lists.dragonflybsd.org/pipermail/users/2019-September/358280.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_dragonfly.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "lists.dragonflybsd.org"
+  },
+  {
+    "url": "http://man7.org/linux/man-pages/man1/keyctl.1.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "http://man7.org/linux/man-pages/man2/keyctl.2.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "http://man7.org/linux/man-pages/man3/keyctl_dh_compute.3.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "http://man7.org/linux/man-pages/man3/keyctl_get_keyring_ID.3.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "http://man7.org/linux/man-pages/man3/keyctl_instantiate_iov.3.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "http://man7.org/linux/man-pages/man3/keyctl_join_session_keyring.3.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "http://man7.org/linux/man-pages/man3/keyctl_restrict_keyring.3.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "http://man7.org/linux/man-pages/man3/keyctl_search.3.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "http://man7.org/linux/man-pages/man3/keyctl_setperm.3.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "http://pkg.go.dev/github.com/google/uuid",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "http://snapshot.debian.org/archive/debian/20260421T000000Z",
+    "sources": [
+      "scripts/build_pcm_bridge_armel.sh"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "snapshot.debian.org"
+  },
+  {
+    "url": "http://tipc.sourceforge.net/",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tipc.sourceforge.net"
+  },
+  {
+    "url": "http://www.chronox.de/crypto-API/crypto/userspace-if.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.chronox.de"
+  },
+  {
+    "url": "http://www.gnu.org/licenses/",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/LICENSES/AGPL-3.0-only.txt"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.gnu.org"
+  },
+  {
+    "url": "http://www.opengis.net/gml",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/ims_headers.go",
+      "ThirdParty/vowifi-go/runtimehost/e911/ims_headers_test.go",
+      "ThirdParty/vowifi-go/runtimehost/voiceclient/emergency.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.opengis.net"
+  },
+  {
+    "url": "http://www.webrtc.org/experiments/rtp-hdrext/abs-capture-time",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/abscapturetimeextension.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.webrtc.org"
+  },
+  {
+    "url": "http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/abssendtimeextension.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/packetizer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.webrtc.org"
+  },
+  {
+    "url": "http://www.webrtc.org/experiments/rtp-hdrext/playout-delay",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/playoutdelayextension.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.webrtc.org"
+  },
+  {
+    "url": "https://aomediacodec.github.io/av1-rtp-spec/v1.0.0.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "aomediacodec.github.io"
+  },
+  {
+    "url": "https://aomediacodec.github.io/av1-spec/av1-spec.pdf#page=39",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/codecs/av1/obu/obu.go"
+    ],
+    "likely_asset": true,
+    "extension": ".pdf",
+    "host": "aomediacodec.github.io"
+  },
+  {
+    "url": "https://aomediacodec.github.io/av1-spec/av1-spec.pdf#page=40",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/codecs/av1/obu/obu.go"
+    ],
+    "likely_asset": true,
+    "extension": ".pdf",
+    "host": "aomediacodec.github.io"
+  },
+  {
+    "url": "https://aur.archlinux.org/packages/lpac-git",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "aur.archlinux.org"
+  },
+  {
+    "url": "https://auroraevernet.ru/upload/iblock/f57/xkjhy4olve0k1n8e0z43hq4nk5h604d2.pdf",
+    "sources": [
+      "docs/THIRD_PARTY_NOTICES.md"
+    ],
+    "likely_asset": true,
+    "extension": ".pdf",
+    "host": "auroraevernet.ru"
+  },
+  {
+    "url": "https://brew.sh/",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/DEVELOPERS.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "brew.sh"
+  },
+  {
+    "url": "https://bsky.app/profile/pion.ly",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".ly",
+    "host": "bsky.app"
+  },
+  {
+    "url": "https://cgit.freebsd.org/src/plain/sys/kern/syscalls.master?h=stable/12",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/mkall.sh",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_freebsd_386.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_freebsd_amd64.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_freebsd_arm.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_freebsd_arm64.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_freebsd_riscv64.go"
+    ],
+    "likely_asset": false,
+    "extension": ".master",
+    "host": "cgit.freebsd.org"
+  },
+  {
+    "url": "https://chromium.googlesource.com/chromium/deps/libsrtp/+/84122798bb16927b1e676bd4f938a6e48e5bf2fe/srtp/include/srtp.h#694",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/protection_profile.go"
+    ],
+    "likely_asset": false,
+    "extension": ".h",
+    "host": "chromium.googlesource.com"
+  },
+  {
+    "url": "https://chromium.googlesource.com/external/webrtc/+/e2a017725570ead5946a4ca8235af27470ca0df9/webrtc/modules/rtp_rtcp/source/rtp_header_extensions.cc#49",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/audiolevelextension.go"
+    ],
+    "likely_asset": false,
+    "extension": ".cc",
+    "host": "chromium.googlesource.com"
+  },
+  {
+    "url": "https://cla.developers.google.com/clas",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CONTRIBUTING.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "cla.developers.google.com"
+  },
+  {
+    "url": "https://codeberg.org/lucaweiss/lpa-gtk",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "codeberg.org"
+  },
+  {
+    "url": "https://codecov.io/bash",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "codecov.io"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/logging",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "codecov.io"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/logging/branch/master/graph/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "codecov.io"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/rtcp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "codecov.io"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/rtcp/branch/master/graph/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "codecov.io"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/rtp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "codecov.io"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/rtp/branch/master/graph/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "codecov.io"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/srtp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "codecov.io"
+  },
+  {
+    "url": "https://codecov.io/gh/pion/srtp/branch/master/graph/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "codecov.io"
+  },
+  {
+    "url": "https://codereview.appspot.com/76400048/#ps1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/wsutil/writer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "codereview.appspot.com"
+  },
+  {
+    "url": "https://contrib.rocks/image?repo=estkme-group/lpac",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "contrib.rocks"
+  },
+  {
+    "url": "https://curl.se/download.html",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/DEVELOPERS.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "curl.se"
+  },
+  {
+    "url": "https://curl.se/windows/dl-$CURL_VERSION/curl-$CURL_VERSION-win64-mingw.zip",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/functions.sh"
+    ],
+    "likely_asset": true,
+    "extension": ".zip",
+    "host": "curl.se"
+  },
+  {
+    "url": "https://curl.se/windows/dl-$CURL_VERSION/curl-$CURL_VERSION-win64a-mingw.zip",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/functions.sh"
+    ],
+    "likely_asset": true,
+    "extension": ".zip",
+    "host": "curl.se"
+  },
+  {
+    "url": "https://cvsweb.openbsd.org/cgi-bin/cvsweb/~checkout~/src/sys/kern/syscalls.master",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_openbsd_386.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_openbsd_amd64.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_openbsd_arm.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_openbsd_arm64.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_openbsd_mips64.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_openbsd_ppc64.go",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_openbsd_riscv64.go"
+    ],
+    "likely_asset": false,
+    "extension": ".master",
+    "host": "cvsweb.openbsd.org"
+  },
+  {
+    "url": "https://dadrian.io/blog/posts/udp-in-go/",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transport_udp.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "dadrian.io"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/draft-ietf-avtcore-rtp-hevc/",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/draft-ietf-payload-vp9/",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/draft-holmer-rmcat-transport-wide-cc-extensions-01",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/draft-ietf-avt-dtls-srtp-03#section-4.1.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/protection_profile.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/draft-peabody-dispatch-new-uuid-format-03#name-uuid-version-7",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/version7.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/draft-peabody-dispatch-new-uuid-format-03#uuidv6",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/version6.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc2543#section-6.29",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/request.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-17.1.1.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction_client_tx.go",
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction_server_tx_fsm.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-17.1.1.3",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/request.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-17.2.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction_server_tx_fsm.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-17.2.3",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-18",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transport_layer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-18.2.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transport_layer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-18.2.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transport_layer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-19.1.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/parse_uri.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-20.10",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/parse_address.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-21",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/message.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-25.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/parse_address.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-9.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction_client_tx_fsm.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3261#section-9.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction_layer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3263#section-5",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transport_layer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3581#section-4",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/request.go",
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/response.go",
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transport_layer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc3581#section-6",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transport_udp.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc4122",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc5626#section-3.5.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transport_tcp.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://datatracker.ietf.org/doc/html/rfc6026#section-7.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction_client_tx_fsm.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "datatracker.ietf.org"
+  },
+  {
+    "url": "https://developer.apple.com/documentation/foundation/processinfo/beginactivity(options:reason",
+    "sources": [
+      "docs/CODEX_PHONE.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "developer.apple.com"
+  },
+  {
+    "url": "https://developer.apple.com/documentation/kernel/1387446-sysctlbyname/determining_instruction_set_characteristics",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/cpu/cpu_darwin_arm64.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "developer.apple.com"
+  },
+  {
+    "url": "https://developer.apple.com/documentation/webkit/wkpreferences/inactiveschedulingpolicy-swift.property",
+    "sources": [
+      "docs/CODEX_PHONE.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": ".property",
+    "host": "developer.apple.com"
+  },
+  {
+    "url": "https://discord.gg/PngbdqpFbt",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "discord.gg"
+  },
+  {
+    "url": "https://dl.google.com/go/go${GO_VERSION}.linux-amd64.tar.gz",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml"
+    ],
+    "likely_asset": true,
+    "extension": ".gz",
+    "host": "dl.google.com"
+  },
+  {
+    "url": "https://docs.kernel.org/arch/riscv/hwprobe.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/cpu/cpu_linux_riscv64.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "docs.kernel.org"
+  },
+  {
+    "url": "https://docs.renovatebot.com/renovate-schema.json",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/renovate.json",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/renovate.json",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/renovate.json",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/renovate.json"
+    ],
+    "likely_asset": true,
+    "extension": ".json",
+    "host": "docs.renovatebot.com"
+  },
+  {
+    "url": "https://downloads.openwrt.org/releases/24.10.2/targets/",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "downloads.openwrt.org"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/RTP_payload_formats",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/payload_types.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "en.wikipedia.org"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/SAE_J1939",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "en.wikipedia.org"
+  },
+  {
+    "url": "https://euicc-manual.osmocom.org/docs/lpa/applet-id-oem/",
+    "sources": [
+      "docs/ISDR_AID_SOURCES.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "euicc-manual.osmocom.org"
+  },
+  {
+    "url": "https://example.com",
+    "sources": [
+      "Tests/test_codex_phone.py",
+      "docs/CODEX_PHONE.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.com"
+  },
+  {
+    "url": "https://example.test/address",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/address?ok=1",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go",
+      "ThirdParty/vowifi-go/runtimehost/e911/http_digest_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/address?ok=proxy",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/http_digest_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/address?ok=qop",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/http_digest_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/e911",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/carrier/carrier_test.go",
+      "ThirdParty/vowifi-go/runtimehost/e911/entitlement_cache_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/e911/json",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/e911/websheet",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go",
+      "ThirdParty/vowifi-go/runtimehost/e911/entitlement_cache_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/e911/xml",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/e911/xml-websheet",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/entitlement",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/carrier/carrier_test.go",
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go",
+      "ThirdParty/vowifi-go/runtimehost/e911/http_auth_test.go",
+      "ThirdParty/vowifi-go/runtimehost/e911/http_digest_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/entitlement?slot=1",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/http_digest_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/identity-e911",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/identity/identity_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/lab-e911",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/carrier/carrier_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/lab-entitlement",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/carrier/carrier_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/location-policy/e911",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/ims_headers_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/static",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/static?existing=1",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/websheet",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go",
+      "ThirdParty/vowifi-go/runtimehost/e911/http_auth_test.go",
+      "ThirdParty/vowifi-go/runtimehost/e911/http_digest_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://example.test/xml-address",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/e911_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "example.test"
+  },
+  {
+    "url": "https://fsf.org/",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/driver/LICENSE",
+      "Sources/CEuiccCore/Vendor/lpac/src/LICENSE",
+      "ThirdParty/vowifi-go/LICENSE"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "fsf.org"
+  },
+  {
+    "url": "https://fsfe.org",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/workflows/reuse-lint.yaml"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "fsfe.org"
+  },
+  {
+    "url": "https://git.ac/mirror/OpenEUICC/commit/d40b8399114b0b5a665680adfdd0c8ad49ed11fc",
+    "sources": [
+      "docs/ISDR_AID_SOURCES.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "git.ac"
+  },
+  {
+    "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=77c97b4ee21290f5f083173d957843b615abbff2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/cpu/cpu_linux_arm64.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "git.kernel.org"
+  },
+  {
+    "url": "https://gitea.angry.im/PeterCxy/OpenEUICC",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "gitea.angry.im"
+  },
+  {
+    "url": "https://gitea.angry.im/PeterCxy/OpenEUICC/src/branch/master/app-common/src/main/java/im/angry/openeuicc/util/PreferenceUtils.kt",
+    "sources": [
+      "docs/ISDR_AID_SOURCES.md"
+    ],
+    "likely_asset": false,
+    "extension": ".kt",
+    "host": "gitea.angry.im"
+  },
+  {
+    "url": "https://github.com/DragonFlyBSD/DragonFlyBSD/blob/master/sys/sys/param.h",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_dragonfly.go"
+    ],
+    "likely_asset": false,
+    "extension": ".h",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/IchthysMaranatha/asterisk-chan-quectel",
+    "sources": [
+      "docs/THIRD_PARTY_NOTICES.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/Windows-on-ARM-Experiments/mingw-woarm64-build",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-debian.sh"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/alpinelinux/aports/blob/master/community/lpac/APKBUILD",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/apple-oss-distributions/xnu/blob/xnu-11215.1.10/osfmk/i386/fpu.c#L214-L240",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/cpu/cpu_darwin_x86.go"
+    ],
+    "likely_asset": false,
+    "extension": ".c",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/archlinuxcn/repo#readme",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/archlinuxcn/repo/blob/master/archlinuxcn/lpac-git/PKGBUILD",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/archlinuxcn/repo/blob/master/archlinuxcn/lpac/PKGBUILD",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/at-wat",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/bluerobotics/cellphone-modem-manager",
+    "sources": [
+      "docs/THIRD_PARTY_NOTICES.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/celldock/celldock-for-mac",
+    "sources": [
+      "docs/CODEX_PHONE.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/creamlike1024/EasyLPAC/blob/master/config.go",
+    "sources": [
+      "docs/ISDR_AID_SOURCES.md"
+    ],
+    "likely_asset": false,
+    "extension": ".go",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/creamlike1024/EasyLPAC/releases/latest",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/crossbario/autobahn-testsuite",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/emiago/sipgo/issues/168",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction_client_tx.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/estkme-group/lpac",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/CMakeLists.txt"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/estkme-group/lpac.git",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/DEVELOPERS.md"
+    ],
+    "likely_asset": false,
+    "extension": ".git",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/estkme-group/lpac/graphs/contributors",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/estkme-group/lpac/releases/latest",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/estkme-group/lpac/tree/v2.3.0/cjson",
+    "sources": [
+      "docs/THIRD_PARTY_NOTICES.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/estkme-group/lpac/tree/v2.3.0/euicc",
+    "sources": [
+      "docs/THIRD_PARTY_NOTICES.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/estkme-group/openeuicc",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/estkme-group/rlpa-server",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/ghettovoice/gosip",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction_server_tx_fsm.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/gobwas/ws-examples",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/gobwas/ws/actions?query=workflow%3ACI",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/gobwas/ws/workflows/CI/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google-github-actions/release-please-action",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CONTRIBUTING.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/commit/016b199544692f745ffc8867b914129ecb47ef06",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/commit/574e6874943741fb99d41764c705173ada5293f0",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/commit/9ee7366e66c9ad96bab89139418a713dc584ae29",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/commit/a2b2b32373ff0b1a312b7fdf6d38a977099698a6",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/commit/c58770eb495f55fe2ced6284f93c5158a62e53e3",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/commit/cd5fbbdd02f3e3467ac18940e07e062be1f864b4",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/compare/v1.3.0...v1.3.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": ".1",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/compare/v1.3.1...v1.4.0",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": ".0",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/compare/v1.4.0...v1.5.0",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": ".0",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/compare/v1.5.0...v1.6.0",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": ".0",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/issues/118",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/issues/133",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/issues/141",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/issues/149",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/issues/150",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/google/uuid/issues/153",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CHANGELOG.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/moluncn/mavo",
+    "sources": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/nix-community/NUR#readme",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/nix-community/nur-combined/blob/master/repos/linyinfeng/pkgs/lpac/default.nix",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": ".nix",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/openai/codex/blob/main/codex-rs/core/src/realtime_conversation.rs",
+    "sources": [
+      "docs/CODEX_PHONE.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": ".rs",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/openwrt/packages/blob/master/utils/lpac/Makefile",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/patriczeq/WWANManager",
+    "sources": [
+      "docs/THIRD_PARTY_NOTICES.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/pion/.goassets",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/codecov.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/codecov.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/codecov.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/codecov.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/codecov.yml"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/pion/webrtc/issues/2403",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/packet.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/pion/webrtc/issues/9",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/pion/webrtc/wiki/Contributing",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/the-modem-distro/quectel_eg25_kernel",
+    "sources": [
+      "docs/THIRD_PARTY_NOTICES.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/codex/idock-liquid-glass/docs/IDOCK_PRO_MAX.zh-CN.md",
+    "sources": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": ".md",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/codex/idock-liquid-glass/docs/IDOCK_UI_AUDIT.zh-CN.md",
+    "sources": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": ".md",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases",
+    "sources": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.0-codex-preview.1/CellDock-Codex-0.4.0-107-arm64.zip",
+    "sources": [
+      "release:v0.4.0-codex-preview.1:CellDock-Codex-0.4.0-107-arm64.zip"
+    ],
+    "likely_asset": true,
+    "extension": ".zip",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.0-codex-preview.1/CellDock-Codex-0.4.0-107-arm64.zip.sha256",
+    "sources": [
+      "release:v0.4.0-codex-preview.1:CellDock-Codex-0.4.0-107-arm64.zip.sha256"
+    ],
+    "likely_asset": true,
+    "extension": ".sha256",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.1-codex-preview.1/CellDock-Codex-0.4.1-108-arm64.zip",
+    "sources": [
+      "release:v0.4.1-codex-preview.1:CellDock-Codex-0.4.1-108-arm64.zip"
+    ],
+    "likely_asset": true,
+    "extension": ".zip",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.1-codex-preview.1/CellDock-Codex-0.4.1-108-arm64.zip.sha256",
+    "sources": [
+      "release:v0.4.1-codex-preview.1:CellDock-Codex-0.4.1-108-arm64.zip.sha256"
+    ],
+    "likely_asset": true,
+    "extension": ".sha256",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.2-codex-preview.1/CellDock-Codex-0.4.2-109-arm64.zip",
+    "sources": [
+      "release:v0.4.2-codex-preview.1:CellDock-Codex-0.4.2-109-arm64.zip"
+    ],
+    "likely_asset": true,
+    "extension": ".zip",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.4.2-codex-preview.1/CellDock-Codex-0.4.2-109-arm64.zip.sha256",
+    "sources": [
+      "release:v0.4.2-codex-preview.1:CellDock-Codex-0.4.2-109-arm64.zip.sha256"
+    ],
+    "likely_asset": true,
+    "extension": ".sha256",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.5.0-idock-preview.1/iDock-Pro-Max-0.5.0-114-arm64.zip",
+    "sources": [
+      "release:v0.5.0-idock-preview.1:iDock-Pro-Max-0.5.0-114-arm64.zip"
+    ],
+    "likely_asset": true,
+    "extension": ".zip",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.5.1-idock-preview.1/iDock-Pro-Max-0.5.1-115-arm64.zip",
+    "sources": [
+      "release:v0.5.1-idock-preview.1:iDock-Pro-Max-0.5.1-115-arm64.zip"
+    ],
+    "likely_asset": true,
+    "extension": ".zip",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases/download/v0.5.2-idock-preview.1/iDock-Pro-Max-0.5.2-123-arm64.zip",
+    "sources": [
+      "release:v0.5.2-idock-preview.1:iDock-Pro-Max-0.5.2-123-arm64.zip"
+    ],
+    "likely_asset": true,
+    "extension": ".zip",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/warthog618/sms",
+    "sources": [
+      "docs/THIRD_PARTY_NOTICES.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://gitweb.dragonflybsd.org/dragonfly.git/blob_plain/HEAD:/sys/kern/syscalls.master",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/mkall.sh",
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/zsysnum_dragonfly_amd64.go"
+    ],
+    "likely_asset": false,
+    "extension": ".master",
+    "host": "gitweb.dragonflybsd.org"
+  },
+  {
+    "url": "https://go.dev/issue/54254",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_solaris.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "go.dev"
+  },
+  {
+    "url": "https://godoc.org/github.com/gobwas/httphead",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "godoc.org"
+  },
+  {
+    "url": "https://godoc.org/github.com/gobwas/httphead?status.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "godoc.org"
+  },
+  {
+    "url": "https://godoc.org/github.com/gobwas/pool",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/pool/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "godoc.org"
+  },
+  {
+    "url": "https://godoc.org/github.com/gobwas/pool?status.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/pool/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "godoc.org"
+  },
+  {
+    "url": "https://godoc.org/github.com/gobwas/ws",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "godoc.org"
+  },
+  {
+    "url": "https://godoc.org/github.com/gobwas/ws?status.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "godoc.org"
+  },
+  {
+    "url": "https://godoc.org/golang.org/x/sys/unix",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "godoc.org"
+  },
+  {
+    "url": "https://golang.org",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "golang.org"
+  },
+  {
+    "url": "https://golang.org/cl/134395",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sync/singleflight/singleflight.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "golang.org"
+  },
+  {
+    "url": "https://golang.org/cl/162887",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/cpu/cpu_gccgo_s390x.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "golang.org"
+  },
+  {
+    "url": "https://golang.org/cl/209597",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/cpu/parse.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "golang.org"
+  },
+  {
+    "url": "https://golang.org/pkg/compress/flate/",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "golang.org"
+  },
+  {
+    "url": "https://goreportcard.com/badge/github.com/pion/logging",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "goreportcard.com"
+  },
+  {
+    "url": "https://goreportcard.com/badge/github.com/pion/rtcp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "goreportcard.com"
+  },
+  {
+    "url": "https://goreportcard.com/badge/github.com/pion/rtp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "goreportcard.com"
+  },
+  {
+    "url": "https://goreportcard.com/badge/github.com/pion/srtp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "goreportcard.com"
+  },
+  {
+    "url": "https://goreportcard.com/report/github.com/pion/logging",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "goreportcard.com"
+  },
+  {
+    "url": "https://goreportcard.com/report/github.com/pion/rtcp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "goreportcard.com"
+  },
+  {
+    "url": "https://goreportcard.com/report/github.com/pion/rtp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "goreportcard.com"
+  },
+  {
+    "url": "https://goreportcard.com/report/github.com/pion/srtp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "goreportcard.com"
+  },
+  {
+    "url": "https://groups.google.com/forum/#!forum/pion",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "groups.google.com"
+  },
+  {
+    "url": "https://img.shields.io/badge/License-MIT-yellow.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/badge/follow-us%20on%20bluesky-gray.svg?longCache=true&logo=bluesky&colorB=brightblue",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/badge/join-us%20on%20discord-gray.svg?longCache=true&logo=discord&colorB=brightblue",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/badge/pion-logging-gray.svg?longCache=true&colorB=brightgreen",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/badge/pion-rtcp-gray.svg?longCache=true&colorB=brightgreen",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/badge/pion-rtp-gray.svg?longCache=true&colorB=brightgreen",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/badge/pion-srtp-gray.svg?longCache=true&colorB=brightgreen",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/github/actions/workflow/status/pion/logging/test.yaml",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".yaml",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/github/actions/workflow/status/pion/rtcp/test.yaml",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".yaml",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/github/actions/workflow/status/pion/rtp/test.yaml",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".yaml",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://img.shields.io/github/actions/workflow/status/pion/srtp/test.yaml",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".yaml",
+    "host": "img.shields.io"
+  },
+  {
+    "url": "https://invite.slack.golangbridge.org/",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "invite.slack.golangbridge.org"
+  },
+  {
+    "url": "https://json-schema.org/draft/2020-12/schema",
+    "sources": [
+      "ThirdParty/vowifi-go/internal/tracefixture/transcript.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "json-schema.org"
+  },
+  {
+    "url": "https://launchpad.net/libqmi",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "launchpad.net"
+  },
+  {
+    "url": "https://launchpad.net/ubuntu/+archive/primary/+files/gir1.2-qmi-1.0_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "likely_asset": true,
+    "extension": ".deb",
+    "host": "launchpad.net"
+  },
+  {
+    "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib-dev_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "likely_asset": true,
+    "extension": ".deb",
+    "host": "launchpad.net"
+  },
+  {
+    "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib5_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "likely_asset": true,
+    "extension": ".deb",
+    "host": "launchpad.net"
+  },
+  {
+    "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-proxy_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "likely_asset": true,
+    "extension": ".deb",
+    "host": "launchpad.net"
+  },
+  {
+    "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-utils_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "likely_asset": true,
+    "extension": ".deb",
+    "host": "launchpad.net"
+  },
+  {
+    "url": "https://launchpad.net/~daniel-gimpelevich/+archive/ubuntu/ssl/+sourcepub/17063242/+listing-archive-extra",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "launchpad.net"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/app-server",
+    "sources": [
+      "docs/CODEX_PHONE.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "learn.chatgpt.com"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/features/voice",
+    "sources": [
+      "docs/CODEX_PHONE.zh-CN.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "learn.chatgpt.com"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/cpp/build/arm64-windows-abi-conventions?view=msvc-170#base-requirements",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/cpu/cpu_windows_arm64.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "learn.microsoft.com"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-isprocessorfeaturepresent",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/cpu/cpu_windows.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "learn.microsoft.com"
+  },
+  {
+    "url": "https://lis.example.test/location/abc",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/e911/ims_headers_test.go",
+      "ThirdParty/vowifi-go/runtimehost/voiceclient/emergency_test.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "lis.example.test"
+  },
+  {
+    "url": "https://loongson.github.io/LoongArch-Documentation/LoongArch-Vol1-EN.html#_cpucfg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/cpu/cpu_loong64.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "loongson.github.io"
+  },
+  {
+    "url": "https://man7.org/linux/man-pages/man2/mount_setattr.2.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "https://man7.org/linux/man-pages/man2/sched_getattr.2.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "https://man7.org/linux/man-pages/man2/sched_setattr.2.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "https://man7.org/linux/man-pages/man2/select.2.html#NOTES",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "man7.org"
+  },
+  {
+    "url": "https://mycompany.com/myDLOARegistrar",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/USAGE.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "mycompany.com"
+  },
+  {
+    "url": "https://pcsclite.apdu.fr/api/group__ErrorCodes.html#ga359a9e85e3b7c83c76507a096452b74f",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/FAQ.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "pcsclite.apdu.fr"
+  },
+  {
+    "url": "https://pcsclite.apdu.fr/api/group__ErrorCodes.html#ga36d821a0458f935ddbe345f10408a988",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/FAQ.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "pcsclite.apdu.fr"
+  },
+  {
+    "url": "https://pcsclite.apdu.fr/api/group__ErrorCodes.html#ga81b59e9319d3fcd0d957d98781b3ebd2",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/FAQ.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "pcsclite.apdu.fr"
+  },
+  {
+    "url": "https://pcsclite.apdu.fr/api/group__ErrorCodes.html#gaa2efd953946973972b1afc5d0343820c",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/FAQ.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "pcsclite.apdu.fr"
+  },
+  {
+    "url": "https://pion.ly",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/.golangci.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/.goreleaser.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/LICENSE",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/codecov.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/logger.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/scoped.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/.golangci.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/.goreleaser.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/LICENSE",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/application_defined.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/codecov.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/compound_packet.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/doc.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/errors.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/extended_report.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/full_intra_request.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/goodbye.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/header.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/packet.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/packet_buffer.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/packet_stringifier.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/picture_loss_indication.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/rapid_resynchronization_request.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/raw_packet.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/receiver_estimated_maximum_bitrate.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/receiver_report.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/reception_report.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/rfc8888.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/sender_report.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/slice_loss_indication.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/source_description.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/transport_layer_cc.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/transport_layer_nack.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/util.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/.golangci.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/.goreleaser.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/abscapturetimeextension.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/abssendtimeextension.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/audiolevelextension.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/codecov.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/codecs/av1/obu/errors.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/codecs/av1/obu/leb128.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/codecs/av1/obu/obu.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/depacketizer.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/error.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/header_extension.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/packet.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/packetizer.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/partitionheadchecker.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/payload_types.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/playoutdelayextension.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/rand.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/rtp.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/sequencer.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/transportccextension.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/vlaextension.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/.golangci.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/.goreleaser.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/LICENSE",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/codecov.yml",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/context.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/crypto.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/errors.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/key_derivation.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/keying.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/option.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/protection_profile.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/protection_profile_with_args.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/session.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/session_srtcp.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/session_srtp.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtcp.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp_cipher.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp_cipher_aead_aes_gcm.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp_cipher_aes_cm_hmac_sha1.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp_cryptex.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/stream.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/stream_srtcp.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/stream_srtp.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/util.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/LICENSE",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/deadline/deadline.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/deadline/timer.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/deadline/timer_generic.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/deadline/timer_js.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/packetio/buffer.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/packetio/errors.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/packetio/hardlimit.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/packetio/no_hardlimit.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/replaydetector/fixedbig.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/replaydetector/replaydetector.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/utils/xor/xor_arm.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/utils/xor/xor_generic.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/transport/v4/utils/xor/xor_old.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "pion.ly"
+  },
+  {
+    "url": "https://pkg.go.dev/badge/github.com/google/uuid.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "https://pkg.go.dev/badge/github.com/pion/logging.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "https://pkg.go.dev/badge/github.com/pion/rtcp.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "https://pkg.go.dev/badge/github.com/pion/rtp.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "https://pkg.go.dev/badge/github.com/pion/srtp.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "https://pkg.go.dev/github.com/google/uuid",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "https://pkg.go.dev/github.com/pion/logging",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "https://pkg.go.dev/github.com/pion/rtcp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "https://pkg.go.dev/github.com/pion/rtp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "https://pkg.go.dev/github.com/pion/srtp",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "pkg.go.dev"
+  },
+  {
+    "url": "https://pkgs.alpinelinux.org/packages?name=lpac&branch=v3.20",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "pkgs.alpinelinux.org"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml"
+    ],
+    "likely_asset": true,
+    "extension": ".sh",
+    "host": "raw.githubusercontent.com"
+  },
+  {
+    "url": "https://releases.ubuntu.com/14.04/",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/LINUX-DIST.md"
+    ],
+    "likely_asset": false,
+    "extension": ".04",
+    "host": "releases.ubuntu.com"
+  },
+  {
+    "url": "https://sentitlement2.mobile.att.net/WFC",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/carrier/carrier.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "sentitlement2.mobile.att.net"
+  },
+  {
+    "url": "https://sourcegraph.com/github.com/pion/rtcp/-/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "sourcegraph.com"
+  },
+  {
+    "url": "https://sourcegraph.com/github.com/pion/rtcp?badge",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "sourcegraph.com"
+  },
+  {
+    "url": "https://sourcegraph.com/github.com/pion/rtp/-/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "sourcegraph.com"
+  },
+  {
+    "url": "https://sourcegraph.com/github.com/pion/rtp?badge",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "sourcegraph.com"
+  },
+  {
+    "url": "https://sourcegraph.com/github.com/pion/srtp/-/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "sourcegraph.com"
+  },
+  {
+    "url": "https://sourcegraph.com/github.com/pion/srtp?badge",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "sourcegraph.com"
+  },
+  {
+    "url": "https://sourceware.org/git/?p=glibc.git;a=blob;f=sysdeps/unix/sysv/linux/faccessat.c;hb=HEAD",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "sourceware.org"
+  },
+  {
+    "url": "https://stackoverflow.com/questions/22892120/how-to-generate-a-random-string-of-a-fixed-length-in-go",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/utils.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "stackoverflow.com"
+  },
+  {
+    "url": "https://tools.ietf.org/html/draft-alvestrand-rmcat-remb-03",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/receiver_estimated_maximum_bitrate.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/draft-holmer-rmcat-transport-wide-cc-extensions-01",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/transportccextension.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/draft-holmer-rmcat-transport-wide-cc-extensions-01#page-5",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/header.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/transport_layer_cc.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/draft-holmer-rmcat-transport-wide-cc-extensions-01#page-7",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/transport_layer_cc.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/draft-holmer-rmcat-transport-wide-cc-extensions-01#section-3.1.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/transport_layer_cc.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/draft-holmer-rmcat-transport-wide-cc-extensions-01#section-3.1.4",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/transport_layer_cc.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/draft-holmer-rmcat-transport-wide-cc-extensions-01#section-3.1.5",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/transport_layer_cc.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc2616#section-2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/httphead.go",
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/lexer.go",
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/writer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc2616#section-2.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/octet.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc3550#appendix-A.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/context.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc3711#appendix-B.3",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/key_derivation.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc3711#section-4.1.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/key_derivation.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc3711#section-4.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp_cipher_aes_cm_hmac_sha1.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc4585#page-33",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/transport_layer_cc.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc4585#section-6.2.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/transport_layer_nack.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc5764",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/keying.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6265#section-4.1.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/cookie.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-4.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/dialer.go",
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/server.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-4.2.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/server.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-4.2.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/dialer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-5.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/frame.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-5.3",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/wsutil/handler.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-5.5",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/frame.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-5.6",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/frame.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-7.1.5",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/wsutil/handler.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-7.4",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/frame.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-7.4.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/frame.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-7.4.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/frame.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6455#section-9.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/dialer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc6464",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/audiolevelextension.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc7692#section-7",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/ws/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc7714",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp_cipher.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc7714#section-17",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp_cipher_aead_aes_gcm.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc7714#section-8.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp_cipher_aead_aes_gcm.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc7714#section-9.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp_cipher_aead_aes_gcm.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "tools.ietf.org"
+  },
+  {
+    "url": "https://travis-ci.org/gobwas/httphead",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "travis-ci.org"
+  },
+  {
+    "url": "https://travis-ci.org/gobwas/httphead.svg?branch=master",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/gobwas/httphead/README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".svg",
+    "host": "travis-ci.org"
+  },
+  {
+    "url": "https://twitter.com/_pion",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/logging/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "twitter.com"
+  },
+  {
+    "url": "https://user:pass@example.com",
+    "sources": [
+      "Tests/test_codex_phone.py"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "user:pass@example.com"
+  },
+  {
+    "url": "https://vowifi-go.invalid/schemas/tracefixture-transcript-v1.json",
+    "sources": [
+      "ThirdParty/vowifi-go/internal/tracefixture/transcript.go"
+    ],
+    "likely_asset": true,
+    "extension": ".json",
+    "host": "vowifi-go.invalid"
+  },
+  {
+    "url": "https://webrtc-review.googlesource.com/c/src/+/358360",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/sequencer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "webrtc-review.googlesource.com"
+  },
+  {
+    "url": "https://webrtc.googlesource.com/src/%2B/main/docs/native-code/rtp-hdrext/playout-delay/README.md",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".md",
+    "host": "webrtc.googlesource.com"
+  },
+  {
+    "url": "https://webrtc.googlesource.com/src/%2B/refs/heads/main/docs/native-code/rtp-hdrext/abs-capture-time/README.md",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".md",
+    "host": "webrtc.googlesource.com"
+  },
+  {
+    "url": "https://webrtc.googlesource.com/src/%2B/refs/heads/main/docs/native-code/rtp-hdrext/abs-send-time/README.md",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".md",
+    "host": "webrtc.googlesource.com"
+  },
+  {
+    "url": "https://webrtc.googlesource.com/src/+/refs/heads/main/docs/native-code/rtp-hdrext/video-layers-allocation00",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/vlaextension.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "webrtc.googlesource.com"
+  },
+  {
+    "url": "https://www.att.com/acctmgmt/wireless/e911",
+    "sources": [
+      "ThirdParty/vowifi-go/runtimehost/carrier/carrier.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.att.com"
+  },
+  {
+    "url": "https://www.conventionalcommits.org",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/google/uuid/CONTRIBUTING.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.conventionalcommits.org"
+  },
+  {
+    "url": "https://www.cs.columbia.edu/sip/compact.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/headers.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.cs.columbia.edu"
+  },
+  {
+    "url": "https://www.freebsd.org/doc/en_US.ISO8859-1/books/porters-handbook/versions.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_freebsd.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.freebsd.org"
+  },
+  {
+    "url": "https://www.gnu.org/licenses/",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/driver/LICENSE",
+      "Sources/CEuiccCore/Vendor/lpac/src/LICENSE",
+      "ThirdParty/vowifi-go/LICENSE"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.gnu.org"
+  },
+  {
+    "url": "https://www.gsma.com/esim/wp-content/uploads/2023/02/SGP.02-v4.3.pdf",
+    "sources": [
+      "docs/ISDR_AID_SOURCES.md"
+    ],
+    "likely_asset": true,
+    "extension": ".pdf",
+    "host": "www.gsma.com"
+  },
+  {
+    "url": "https://www.gsma.com/solutions-and-impact/technologies/esim/wp-content/uploads/2020/06/SGP.22-v2.2.2.pdf",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/README.md",
+      "Sources/CEuiccCore/Vendor/lpac/docs/DEVELOPERS.md"
+    ],
+    "likely_asset": true,
+    "extension": ".pdf",
+    "host": "www.gsma.com"
+  },
+  {
+    "url": "https://www.iana.org/assignments/rtp-parameters/rtp-parameters.xhtml",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/payload_types.go"
+    ],
+    "likely_asset": false,
+    "extension": ".xhtml",
+    "host": "www.iana.org"
+  },
+  {
+    "url": "https://www.iana.org/assignments/rtp-parameters/rtp-parameters.xhtml#rtp-parameters-4",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/header.go"
+    ],
+    "likely_asset": false,
+    "extension": ".xhtml",
+    "host": "www.iana.org"
+  },
+  {
+    "url": "https://www.iana.org/assignments/rtp-parameters/rtp-parameters.xhtml#rtp-parameters-5",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/source_description.go"
+    ],
+    "likely_asset": false,
+    "extension": ".xhtml",
+    "host": "www.iana.org"
+  },
+  {
+    "url": "https://www.iana.org/assignments/srtp-protection/srtp-protection.xhtml",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/protection_profile.go"
+    ],
+    "likely_asset": false,
+    "extension": ".xhtml",
+    "host": "www.iana.org"
+  },
+  {
+    "url": "https://www.kernel.org/doc/Documentation/networking/can.txt",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": true,
+    "extension": ".txt",
+    "host": "www.kernel.org"
+  },
+  {
+    "url": "https://www.kernel.org/doc/Documentation/networking/j1939.rst",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/syscall_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".rst",
+    "host": "www.kernel.org"
+  },
+  {
+    "url": "https://www.kernel.org/doc/html/latest/watchdog/watchdog-api.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/golang.org/x/sys/unix/ioctl_linux.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.kernel.org"
+  },
+  {
+    "url": "https://www.msys2.org/wiki/arm64/",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/docs/DEVELOPERS.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.msys2.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc3261#section-18.1.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transport_layer.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc3261#section-8.1.3.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc3261.html#section-7",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/parser.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc3550#section-5.3.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/packet.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc3550.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc3551.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc3711#section-9.2",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtcp.go",
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/srtp.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc6026#section-7.1",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/emiago/sipgo/sip/transaction_server_tx_fsm.go"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc6184.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc6464.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc7587.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc7741.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc8285.html",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.rfc-editor.org"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc8888.html#name-rtcp-congestion-control-fee",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/rfc8888.go"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.rfc-editor.org"
+  }
+]
