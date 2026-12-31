@@ -1,0 +1,40 @@
+[
+  {
+    "url": "https://dl.google.com/go/go1.13.linux-amd64.tar.gz",
+    "effective_url": "https://dl.google.com/go/go1.13.linux-amd64.tar.gz",
+    "http_status": "200",
+    "content_type": "application/gzip",
+    "curl_exit": 0,
+    "curl_stderr": "",
+    "headers": "HTTP/1.1 200 OK\naccept-ranges: bytes\ncontent-disposition: attachment\ncontent-security-policy: default-src 'none'\nserver: envoy\nx-content-type-options: nosniff\nx-frame-options: SAMEORIGIN\nx-identity-content-length: 120050424\nx-xss-protection: 0\ndate: Thu, 31 Dec 2026 20:13:13 GMT\ncache-control: no-transform,public,max-age=86400\nlast-modified: Tue, 03 Sep 2019 17:44:40 GMT\netag: \"44a2d2\"\ncontent-type: application/gzip\nvary: Accept-Encoding\ncontent-length: 120050424\nage: 0\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000\n\n",
+    "ok": true,
+    "path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ThirdParty/go1.13.linux-amd64.tar.gz",
+    "size": 120050424,
+    "sha256": "68a2297eb099d1a76097905a2ce334e3155004ec08cdea85f24527be3c48e856",
+    "saved_as": "go1.13.linux-amd64.tar.gz",
+    "original_url": "https://dl.google.com/go/go${GO_VERSION}.linux-amd64.tar.gz",
+    "source_files": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml"
+    ],
+    "kind": "expanded"
+  },
+  {
+    "url": "https://dl.google.com/go/go1.14.linux-amd64.tar.gz",
+    "effective_url": "https://dl.google.com/go/go1.14.linux-amd64.tar.gz",
+    "http_status": "200",
+    "content_type": "application/gzip",
+    "curl_exit": 0,
+    "curl_stderr": "",
+    "headers": "HTTP/1.1 200 OK\naccept-ranges: bytes\ncontent-disposition: attachment\ncontent-security-policy: default-src 'none'\nserver: envoy\nx-content-type-options: nosniff\nx-frame-options: SAMEORIGIN\nx-identity-content-length: 123550266\nx-xss-protection: 0\ndate: Thu, 31 Dec 2026 20:13:16 GMT\ncache-control: no-transform,public,max-age=86400\nlast-modified: Tue, 25 Feb 2020 19:37:58 GMT\netag: \"54e8a9\"\ncontent-type: application/gzip\nvary: Accept-Encoding\ncontent-length: 123550266\nage: 0\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000\n\n",
+    "ok": true,
+    "path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ThirdParty/go1.14.linux-amd64.tar.gz",
+    "size": 123550266,
+    "sha256": "08df79b46b0adf498ea9f320a0f23d6ec59e9003660b4c9c1ce8e5e2c6f823ca",
+    "saved_as": "go1.14.linux-amd64.tar.gz",
+    "original_url": "https://dl.google.com/go/go${GO_VERSION}.linux-amd64.tar.gz",
+    "source_files": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml"
+    ],
+    "kind": "expanded"
+  }
+]

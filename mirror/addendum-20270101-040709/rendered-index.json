@@ -1,0 +1,30 @@
+[
+  {
+    "number": 1,
+    "kind": "pr",
+    "title": "增加 Mac / iPhone 自动切换与手机独立上网模式",
+    "state": "open",
+    "markdown": "pr-0001.md"
+  },
+  {
+    "number": 2,
+    "kind": "pr",
+    "title": "本地开场录音与 AI 音色选择，缩短接通静音",
+    "state": "open",
+    "markdown": "pr-0002.md"
+  },
+  {
+    "number": 3,
+    "kind": "pr",
+    "title": "飞书外呼中心：机主指令、实时通话与短信通知",
+    "state": "open",
+    "markdown": "pr-0003.md"
+  },
+  {
+    "number": 4,
+    "kind": "pr",
+    "title": "iDock Pro Max: native glass navigation and reliable communication controls",
+    "state": "open",
+    "markdown": "pr-0004.md"
+  }
+]

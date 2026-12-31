@@ -1,0 +1,137 @@
+{
+  "stats": {
+    "thread_urls": 471,
+    "attachment_candidates": 9,
+    "attachments_ok": 9,
+    "attachments_failed": 0,
+    "rendered_threads": 4,
+    "actions_runs": 0,
+    "actions_artifacts": 0,
+    "actions_artifacts_ok": 0,
+    "commit_comments": 0,
+    "submodules": 0,
+    "generated_at": "2026-12-31T20:07:32.141160+00:00",
+    "release_tag": "mirror-archive-20270101-040057",
+    "failures": 0
+  },
+  "failures": [],
+  "manifest": [
+    {
+      "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2Fapp_icon.png?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+      "sources": [
+        "pr-4"
+      ],
+      "http_status": "200",
+      "content_type": "application/json; charset=utf-8",
+      "ok": true,
+      "local_path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/work/mirror/addendum-20270101-040709/attachments/0003-c23daf3e79cf5f68-app_icon.png",
+      "name": "0003-c23daf3e79cf5f68-app_icon.png",
+      "size": 1058,
+      "sha256": "816911f3ca20024c4ef9def4c9799b242d90dc6aabc5cffcc425e5418e121634"
+    },
+    {
+      "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FCallOpening%2Fgreeting.wav?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+      "sources": [
+        "pr-2"
+      ],
+      "http_status": "200",
+      "content_type": "application/json; charset=utf-8",
+      "ok": true,
+      "local_path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/work/mirror/addendum-20270101-040709/attachments/0001-8181489868f06670-greeting.wav",
+      "name": "0001-8181489868f06670-greeting.wav",
+      "size": 114194,
+      "sha256": "5929793b18963ee19b6f8eaf1b27065fbcc0fe3508582e3d93fffe160f3c30ed"
+    },
+    {
+      "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FCallOpening%2Frecording-notice.wav?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+      "sources": [
+        "pr-2"
+      ],
+      "http_status": "200",
+      "content_type": "application/json; charset=utf-8",
+      "ok": true,
+      "local_path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/work/mirror/addendum-20270101-040709/attachments/0002-6d01325d2b640c70-recording-notice.wav",
+      "name": "0002-6d01325d2b640c70-recording-notice.wav",
+      "size": 56128,
+      "sha256": "5546a6d983ec955e54b68748c607d8cf1ae8de6c0fbb00a21b57ec12fc100667"
+    },
+    {
+      "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FCallOpening%2Fgreeting.wav",
+      "sources": [
+        "pr-2"
+      ],
+      "http_status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "ok": true,
+      "local_path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/work/mirror/addendum-20270101-040709/attachments/0004-f7ae81fa18a857ef-greeting.wav",
+      "name": "0004-f7ae81fa18a857ef-greeting.wav",
+      "size": 170111,
+      "sha256": "acb356e5a4dc15c135609695e791bb0e3f801db52d14ace3baaa2185007f42be"
+    },
+    {
+      "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FCallOpening%2Frecording-notice.wav",
+      "sources": [
+        "pr-2"
+      ],
+      "http_status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "ok": true,
+      "local_path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/work/mirror/addendum-20270101-040709/attachments/0005-33577357bba0dc14-recording-notice.wav",
+      "name": "0005-33577357bba0dc14-recording-notice.wav",
+      "size": 170359,
+      "sha256": "1217f913d1c91e6f04f0d199ffc4fc3f6b984a2bf20ef2d44dae35ca7887a361"
+    },
+    {
+      "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2Fapp_icon.png",
+      "sources": [
+        "pr-4"
+      ],
+      "http_status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "ok": true,
+      "local_path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/work/mirror/addendum-20270101-040709/attachments/0006-8d20b66c269005d4-app_icon.png",
+      "name": "0006-8d20b66c269005d4-app_icon.png",
+      "size": 165928,
+      "sha256": "b2896eec19dce9699d94663524d7e8607a3178a8dcd221010ca137dd1f581bd7"
+    },
+    {
+      "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FCallOpening%2Fgreeting.wav",
+      "sources": [
+        "pr-2"
+      ],
+      "http_status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "ok": true,
+      "local_path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/work/mirror/addendum-20270101-040709/attachments/0007-a6e4a60b50947d92-greeting.wav",
+      "name": "0007-a6e4a60b50947d92-greeting.wav",
+      "size": 82062,
+      "sha256": "8a34a1213105c4739f2b9a8e8059857daec6830fc0987d2eb7c1b653ab76bbba"
+    },
+    {
+      "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FCallOpening%2Frecording-notice.wav",
+      "sources": [
+        "pr-2"
+      ],
+      "http_status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "ok": true,
+      "local_path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/work/mirror/addendum-20270101-040709/attachments/0008-dd209637864089f4-recording-notice.wav",
+      "name": "0008-dd209637864089f4-recording-notice.wav",
+      "size": 39874,
+      "sha256": "14ca83d94f364864acb43fb6397e5505f24bf29364e2ba54e5329126ce9163e1"
+    },
+    {
+      "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2Fapp_icon.png",
+      "sources": [
+        "pr-4"
+      ],
+      "http_status": "200",
+      "content_type": "text/html; charset=utf-8",
+      "ok": true,
+      "local_path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/work/mirror/addendum-20270101-040709/attachments/0009-f96acb0acabdbf5f-app_icon.png",
+      "name": "0009-f96acb0acabdbf5f-app_icon.png",
+      "size": 1635441,
+      "sha256": "85a1fead9e45f50b94fa3ee2e77795b897b5b62b4537a1a2aba4f06799141a58"
+    }
+  ]
+}

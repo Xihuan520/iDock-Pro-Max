@@ -1,0 +1,456 @@
+[
+  {
+    "original_url": "https://curl.se/windows/dl-$CURL_VERSION/curl-$CURL_VERSION-win64-mingw.zip",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/functions.sh"
+    ],
+    "resolved_urls": [
+      "https://curl.se/windows/dl-8.6.0_1/curl-8.6.0_1-win64-mingw.zip"
+    ],
+    "attempts": [
+      {
+        "url": "https://curl.se/windows/dl-8.6.0_1/curl-8.6.0_1-win64-mingw.zip",
+        "effective_url": "https://curl.se/windows/dl-8.6.0_1/curl-8.6.0_1-win64-mingw.zip",
+        "http_status": "404",
+        "content_type": "text/html",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 404 Not Found\ncontent-length: 8017\nserver: envoy\ncontent-type: text/html\nlast-modified: Tue, 04 Aug 2026 21:48:32 GMT\netag: \"1f51-6583f9db37495\"\ncontent-security-policy: upgrade-insecure-requests; default-src 'none'; base-uri 'none'; img-src 'self'; style-src 'unsafe-inline' 'self'; form-action 'self'; frame-ancestors 'none'; require-trusted-types-for 'script';\ncross-origin-embedder-policy: require-corp\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\npermissions-policy: accelerometer=(), ambient-light-sensor=(), aria-notify=(), autoplay=(), bluetooth=(), camera=(), captured-surface-control=(), ch-ua-high-entropy-values=(), compute-pressure=(), cross-origin-isolated=(), deferred-fetch=(), deferred-fetch-minimal=(), display-capture=(), encrypted-media=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), language-detector=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), speaker-selection=(), storage-access=(), summarizer=(), translator=(), usb=(), web-share=(), window-management=(), xr-spatial-tracking=()\nreferrer-policy: strict-origin\nx-content-type-options: nosniff\nx-frame-options: deny\nstrict-transport-security: max-age=31536000\nvia: 1.1 varnish, 1.1 varnish\naccept-ranges: bytes\nage: 254\ndate: Thu, 31 Dec 2026 20:13:12 GMT\nx-served-by: cache-bma-essb1270072-BMA, cache-hkg-vhhh8650071-HKG\nx-cache: HIT, HIT\nx-cache-hits: 1, 0\nx-timer: S1798747992.186197,VS0,VE1\nvary: Accept-Encoding\nalt-svc: h3=\":443\";ma=86400,h3-29=\":443\";ma=86400,h3-27=\":443\";ma=86400\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/Sources/curl-8.6.0_1-win64-mingw.zip.html",
+        "size": 8017,
+        "original_url": "https://curl.se/windows/dl-$CURL_VERSION/curl-$CURL_VERSION-win64-mingw.zip",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/functions.sh"
+        ],
+        "kind": "expanded"
+      }
+    ],
+    "ok": false
+  },
+  {
+    "original_url": "https://curl.se/windows/dl-$CURL_VERSION/curl-$CURL_VERSION-win64a-mingw.zip",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/functions.sh"
+    ],
+    "resolved_urls": [
+      "https://curl.se/windows/dl-8.6.0_1/curl-8.6.0_1-win64a-mingw.zip"
+    ],
+    "attempts": [
+      {
+        "url": "https://curl.se/windows/dl-8.6.0_1/curl-8.6.0_1-win64a-mingw.zip",
+        "effective_url": "https://curl.se/windows/dl-8.6.0_1/curl-8.6.0_1-win64a-mingw.zip",
+        "http_status": "404",
+        "content_type": "text/html",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 404 Not Found\ncontent-length: 8017\nserver: envoy\ncontent-type: text/html\nlast-modified: Tue, 04 Aug 2026 21:48:32 GMT\netag: \"1f51-6583f9db37495\"\ncontent-security-policy: upgrade-insecure-requests; default-src 'none'; base-uri 'none'; img-src 'self'; style-src 'unsafe-inline' 'self'; form-action 'self'; frame-ancestors 'none'; require-trusted-types-for 'script';\ncross-origin-embedder-policy: require-corp\ncross-origin-opener-policy: same-origin\ncross-origin-resource-policy: same-origin\npermissions-policy: accelerometer=(), ambient-light-sensor=(), aria-notify=(), autoplay=(), bluetooth=(), camera=(), captured-surface-control=(), ch-ua-high-entropy-values=(), compute-pressure=(), cross-origin-isolated=(), deferred-fetch=(), deferred-fetch-minimal=(), display-capture=(), encrypted-media=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), language-detector=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), speaker-selection=(), storage-access=(), summarizer=(), translator=(), usb=(), web-share=(), window-management=(), xr-spatial-tracking=()\nreferrer-policy: strict-origin\nx-content-type-options: nosniff\nx-frame-options: deny\nstrict-transport-security: max-age=31536000\nvia: 1.1 varnish, 1.1 varnish\naccept-ranges: bytes\nage: 215\ndate: Thu, 31 Dec 2026 20:13:13 GMT\nx-served-by: cache-bma-essb1270056-BMA, cache-hkg-vhhh8650022-HKG\nx-cache: HIT, HIT\nx-cache-hits: 1, 0\nx-timer: S1798747993.067253,VS0,VE1\nvary: Accept-Encoding\nalt-svc: h3=\":443\";ma=86400,h3-29=\":443\";ma=86400,h3-27=\":443\";ma=86400\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/Sources/curl-8.6.0_1-win64a-mingw.zip.html",
+        "size": 8017,
+        "original_url": "https://curl.se/windows/dl-$CURL_VERSION/curl-$CURL_VERSION-win64a-mingw.zip",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/functions.sh"
+        ],
+        "kind": "expanded"
+      }
+    ],
+    "ok": false
+  },
+  {
+    "original_url": "https://dl.google.com/go/go${GO_VERSION}.linux-amd64.tar.gz",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml"
+    ],
+    "resolved_urls": [
+      "https://dl.google.com/go/go1.13.linux-amd64.tar.gz",
+      "https://dl.google.com/go/go1.14.linux-amd64.tar.gz"
+    ],
+    "attempts": [
+      {
+        "url": "https://dl.google.com/go/go1.13.linux-amd64.tar.gz",
+        "effective_url": "https://dl.google.com/go/go1.13.linux-amd64.tar.gz",
+        "http_status": "200",
+        "content_type": "application/gzip",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 200 OK\naccept-ranges: bytes\ncontent-disposition: attachment\ncontent-security-policy: default-src 'none'\nserver: envoy\nx-content-type-options: nosniff\nx-frame-options: SAMEORIGIN\nx-identity-content-length: 120050424\nx-xss-protection: 0\ndate: Thu, 31 Dec 2026 20:13:13 GMT\ncache-control: no-transform,public,max-age=86400\nlast-modified: Tue, 03 Sep 2019 17:44:40 GMT\netag: \"44a2d2\"\ncontent-type: application/gzip\nvary: Accept-Encoding\ncontent-length: 120050424\nage: 0\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000\n\n",
+        "ok": true,
+        "path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ThirdParty/go1.13.linux-amd64.tar.gz",
+        "size": 120050424,
+        "sha256": "68a2297eb099d1a76097905a2ce334e3155004ec08cdea85f24527be3c48e856",
+        "saved_as": "go1.13.linux-amd64.tar.gz",
+        "original_url": "https://dl.google.com/go/go${GO_VERSION}.linux-amd64.tar.gz",
+        "source_files": [
+          "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml"
+        ],
+        "kind": "expanded"
+      },
+      {
+        "url": "https://dl.google.com/go/go1.14.linux-amd64.tar.gz",
+        "effective_url": "https://dl.google.com/go/go1.14.linux-amd64.tar.gz",
+        "http_status": "200",
+        "content_type": "application/gzip",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 200 OK\naccept-ranges: bytes\ncontent-disposition: attachment\ncontent-security-policy: default-src 'none'\nserver: envoy\nx-content-type-options: nosniff\nx-frame-options: SAMEORIGIN\nx-identity-content-length: 123550266\nx-xss-protection: 0\ndate: Thu, 31 Dec 2026 20:13:16 GMT\ncache-control: no-transform,public,max-age=86400\nlast-modified: Tue, 25 Feb 2020 19:37:58 GMT\netag: \"54e8a9\"\ncontent-type: application/gzip\nvary: Accept-Encoding\ncontent-length: 123550266\nage: 0\nalt-svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000\n\n",
+        "ok": true,
+        "path": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ThirdParty/go1.14.linux-amd64.tar.gz",
+        "size": 123550266,
+        "sha256": "08df79b46b0adf498ea9f320a0f23d6ec59e9003660b4c9c1ce8e5e2c6f823ca",
+        "saved_as": "go1.14.linux-amd64.tar.gz",
+        "original_url": "https://dl.google.com/go/go${GO_VERSION}.linux-amd64.tar.gz",
+        "source_files": [
+          "ThirdParty/vowifi-go/vendor/github.com/pion/randutil/.travis.yml"
+        ],
+        "kind": "expanded"
+      }
+    ],
+    "ok": true
+  },
+  {
+    "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/gir1.2-qmi-1.0_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "resolved_urls": [
+      "https://launchpad.net/ubuntu/+archive/primary/+files/gir1.2-qmi-1.0_1.36.0-1_amd64.deb"
+    ],
+    "attempts": [
+      {
+        "url": "https://launchpad.net/ubuntu/+archive/primary/+files/gir1.2-qmi-1.0_1.36.0-1_amd64.deb",
+        "effective_url": "https://launchpad.net/ubuntu/+archive/primary/+files/gir1.2-qmi-1.0_1.36.0-1_amd64.deb",
+        "http_status": "503",
+        "content_type": "text/plain",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:19 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:21 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:23 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:25 GMT\nserver: envoy\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/Sources/gir1.2-qmi-1.0_1.36.0-1_amd64.deb.error",
+        "size": 98,
+        "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/gir1.2-qmi-1.0_$QMI_VERSION.deb",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+        ],
+        "kind": "expanded"
+      },
+      {
+        "url": "https://archive.ubuntu.com/ubuntu/pool/universe/libq/libqmi/gir1.2-qmi-1.0_1.36.0-1_amd64.deb",
+        "effective_url": "https://archive.ubuntu.com/ubuntu/pool/universe/libq/libqmi/gir1.2-qmi-1.0_1.36.0-1_amd64.deb",
+        "http_status": "404",
+        "content_type": "text/html; charset=iso-8859-1",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 404 Not Found\ndate: Thu, 31 Dec 2026 20:13:26 GMT\ncontent-type: text/html; charset=iso-8859-1\nserver: envoy\nset-cookie: __cf_bm=z2tfkT8ia7n4jya3oYVO8b9c3XWZFBavBEvuaN6nQJI-1798748006.2076545-1.0.1.1-K6IeMcfr3Hu2W7Oj_AtDXKo_li2dkWza9lvNWVO_A7TYt_fX9siLEvWQ0boB1fFus6Ume7wwbkTPwaawrBoy236afTE0YtPnZ0pKH67s3y289__V57.tSvO.VL2ucJwo; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ubuntu.com; Expires=Thu, 31 Dec 2026 20:43:26 GMT\nage: 145\nexpires: Fri, 01 Jan 2027 00:13:26 GMT\ncache-control: public, max-age=14400\ncf-cache-status: HIT\ncf-ray: a72bf1decc659d0e-SIN\ntransfer-encoding: chunked\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ubuntu-pool/gir1.2-qmi-1.0_1.36.0-1_amd64.deb.html",
+        "size": 281,
+        "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/gir1.2-qmi-1.0_$QMI_VERSION.deb",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+        ],
+        "kind": "ubuntu-mirror"
+      }
+    ],
+    "ok": false
+  },
+  {
+    "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib-dev_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "resolved_urls": [
+      "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib-dev_1.36.0-1_amd64.deb"
+    ],
+    "attempts": [
+      {
+        "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib-dev_1.36.0-1_amd64.deb",
+        "effective_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib-dev_1.36.0-1_amd64.deb",
+        "http_status": "503",
+        "content_type": "text/plain",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:26 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:28 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:30 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:34 GMT\nserver: envoy\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/Sources/libqmi-glib-dev_1.36.0-1_amd64.deb.error",
+        "size": 98,
+        "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib-dev_$QMI_VERSION.deb",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+        ],
+        "kind": "expanded"
+      },
+      {
+        "url": "https://archive.ubuntu.com/ubuntu/pool/universe/libq/libqmi/libqmi-glib-dev_1.36.0-1_amd64.deb",
+        "effective_url": "https://archive.ubuntu.com/ubuntu/pool/universe/libq/libqmi/libqmi-glib-dev_1.36.0-1_amd64.deb",
+        "http_status": "404",
+        "content_type": "text/html; charset=iso-8859-1",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 404 Not Found\ndate: Thu, 31 Dec 2026 20:13:35 GMT\ncontent-type: text/html; charset=iso-8859-1\nserver: envoy\nset-cookie: __cf_bm=PaHEJV9.VQpojv.n5ZS.f041ycqiLPdqEGkScR2NjZw-1798748015.3880332-1.0.1.1-zECf5e6WgJ2tK0faGBTUfbXCglxLKWaNuRH_7gfssNL9qPv..Vlzh4E_ejwMtWMkciP2BuoemaL0x89Iw2s.dBv0LXCktyd4sd3uNrahkBPs2ozBBitop23yXzjwA6f5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ubuntu.com; Expires=Thu, 31 Dec 2026 20:43:35 GMT\nage: 137\nexpires: Fri, 01 Jan 2027 00:13:35 GMT\ncache-control: public, max-age=14400\ncf-cache-status: HIT\ncf-ray: a72bf218297b88d4-SIN\ntransfer-encoding: chunked\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ubuntu-pool/libqmi-glib-dev_1.36.0-1_amd64.deb.html",
+        "size": 281,
+        "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib-dev_$QMI_VERSION.deb",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+        ],
+        "kind": "ubuntu-mirror"
+      }
+    ],
+    "ok": false
+  },
+  {
+    "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib5_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "resolved_urls": [
+      "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib5_1.36.0-1_amd64.deb"
+    ],
+    "attempts": [
+      {
+        "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib5_1.36.0-1_amd64.deb",
+        "effective_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib5_1.36.0-1_amd64.deb",
+        "http_status": "503",
+        "content_type": "text/plain",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:35 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:37 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:39 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:41 GMT\nserver: envoy\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/Sources/libqmi-glib5_1.36.0-1_amd64.deb.error",
+        "size": 98,
+        "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib5_$QMI_VERSION.deb",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+        ],
+        "kind": "expanded"
+      },
+      {
+        "url": "https://archive.ubuntu.com/ubuntu/pool/universe/libq/libqmi/libqmi-glib5_1.36.0-1_amd64.deb",
+        "effective_url": "https://archive.ubuntu.com/ubuntu/pool/universe/libq/libqmi/libqmi-glib5_1.36.0-1_amd64.deb",
+        "http_status": "404",
+        "content_type": "text/html; charset=iso-8859-1",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 404 Not Found\nDate: Thu, 31 Dec 2026 20:13:44 GMT\nContent-Type: text/html; charset=iso-8859-1\nTransfer-Encoding: chunked\nConnection: keep-alive\nServer: cloudflare\nset-cookie: __cf_bm=Z2en0VHnfUt8lM7DxzhIp3qFi7NghdwcGHiSIYCgq9E-1798748024.4801447-1.0.1.1-LwEgMZc64KPwhlLU98LdilkTGNdCPWGD.ypROh5wJlrccSbN.MsEwtWsrR5kJEZEAPHv08Y_jDmbUermftFz5dS85pXPocFf3P9NXBdibk3ck29RtPPk_eEQ14jzCkoT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ubuntu.com; Expires=Thu, 31 Dec 2026 20:43:44 GMT\nAge: 129\nexpires: Fri, 01 Jan 2027 00:13:44 GMT\nCache-Control: public, max-age=14400\ncf-cache-status: HIT\nCF-RAY: a72bf250f9db8368-SIN\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ubuntu-pool/libqmi-glib5_1.36.0-1_amd64.deb.html",
+        "size": 281,
+        "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-glib5_$QMI_VERSION.deb",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+        ],
+        "kind": "ubuntu-mirror"
+      }
+    ],
+    "ok": false
+  },
+  {
+    "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-proxy_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "resolved_urls": [
+      "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-proxy_1.36.0-1_amd64.deb"
+    ],
+    "attempts": [
+      {
+        "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-proxy_1.36.0-1_amd64.deb",
+        "effective_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-proxy_1.36.0-1_amd64.deb",
+        "http_status": "503",
+        "content_type": "text/plain",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:43 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:46 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:48 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:50 GMT\nserver: envoy\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/Sources/libqmi-proxy_1.36.0-1_amd64.deb.error",
+        "size": 98,
+        "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-proxy_$QMI_VERSION.deb",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+        ],
+        "kind": "expanded"
+      },
+      {
+        "url": "https://archive.ubuntu.com/ubuntu/pool/universe/libq/libqmi/libqmi-proxy_1.36.0-1_amd64.deb",
+        "effective_url": "https://archive.ubuntu.com/ubuntu/pool/universe/libq/libqmi/libqmi-proxy_1.36.0-1_amd64.deb",
+        "http_status": "404",
+        "content_type": "text/html; charset=iso-8859-1",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 404 Not Found\ndate: Thu, 31 Dec 2026 20:13:51 GMT\ncontent-type: text/html; charset=iso-8859-1\nserver: envoy\nset-cookie: __cf_bm=hx9Qf3o59l9TpB2dzOm.ZxKbVrClIGPrd9ltpiJD9Gk-1798748031.587351-1.0.1.1-S813IDF9FjqoUfJTh55ccptz7zvQv7BPNIfPAYPu9dAPfCQiXQlcHkhxvbhi9__4HNZv3dIGq4ZhRJ8LNNF3eLmh5Hp1BU.ER4NOfUTLHooAyMdztf8uN.9lrBqV46MK; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ubuntu.com; Expires=Thu, 31 Dec 2026 20:43:51 GMT\nage: 120\nexpires: Fri, 01 Jan 2027 00:13:51 GMT\ncache-control: public, max-age=14400\ncf-cache-status: HIT\ncf-ray: a72bf27d686a3901-SIN\ntransfer-encoding: chunked\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ubuntu-pool/libqmi-proxy_1.36.0-1_amd64.deb.html",
+        "size": 281,
+        "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-proxy_$QMI_VERSION.deb",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+        ],
+        "kind": "ubuntu-mirror"
+      }
+    ],
+    "ok": false
+  },
+  {
+    "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-utils_$QMI_VERSION.deb",
+    "sources": [
+      "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+    ],
+    "resolved_urls": [
+      "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-utils_1.36.0-1_amd64.deb"
+    ],
+    "attempts": [
+      {
+        "url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-utils_1.36.0-1_amd64.deb",
+        "effective_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-utils_1.36.0-1_amd64.deb",
+        "http_status": "503",
+        "content_type": "text/plain",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:51 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:53 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:55 GMT\nserver: envoy\n\nHTTP/1.1 503 Service Unavailable\ncontent-length: 98\ncontent-type: text/plain\ndate: Thu, 31 Dec 2026 20:13:57 GMT\nserver: envoy\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/Sources/libqmi-utils_1.36.0-1_amd64.deb.error",
+        "size": 98,
+        "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-utils_$QMI_VERSION.deb",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+        ],
+        "kind": "expanded"
+      },
+      {
+        "url": "https://archive.ubuntu.com/ubuntu/pool/universe/libq/libqmi/libqmi-utils_1.36.0-1_amd64.deb",
+        "effective_url": "https://archive.ubuntu.com/ubuntu/pool/universe/libq/libqmi/libqmi-utils_1.36.0-1_amd64.deb",
+        "http_status": "404",
+        "content_type": "text/html; charset=iso-8859-1",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 404 Not Found\ndate: Thu, 31 Dec 2026 20:13:58 GMT\ncontent-type: text/html; charset=iso-8859-1\nserver: envoy\nset-cookie: __cf_bm=pX2zwyFgogh_Ch2KyaX8u1o_y0ZX0gQoQGRD6vvu9XU-1798748038.643136-1.0.1.1-3PezOktd272jWg5vS5O17PwEO1Ai4z.PXoZ4kREQryPAdq3srb6Ei9ZD.KP3mW85KO.wV_MbC1UT556sw5NhTON3l3pimYgcuJPboYVp43_FlItg2_Kc69ZAUhIm39gT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ubuntu.com; Expires=Thu, 31 Dec 2026 20:43:58 GMT\nage: 109\nexpires: Fri, 01 Jan 2027 00:13:58 GMT\ncache-control: public, max-age=14400\ncf-cache-status: HIT\ncf-ray: a72bf2a98f39fe07-SIN\ntransfer-encoding: chunked\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ubuntu-pool/libqmi-utils_1.36.0-1_amd64.deb.html",
+        "size": 281,
+        "original_url": "https://launchpad.net/ubuntu/+archive/primary/+files/libqmi-utils_$QMI_VERSION.deb",
+        "source_files": [
+          "Sources/CEuiccCore/Vendor/lpac/.github/scripts/setup-qmi.sh"
+        ],
+        "kind": "ubuntu-mirror"
+      }
+    ],
+    "ok": false
+  },
+  {
+    "original_url": "https://sourcegraph.com/github.com/pion/rtcp/-/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+    ],
+    "resolved_urls": [
+      "https://sourcegraph.com/github.com/pion/rtcp/-/badge.svg"
+    ],
+    "attempts": [
+      {
+        "url": "https://sourcegraph.com/github.com/pion/rtcp/-/badge.svg",
+        "effective_url": "https://sourcegraph.com/github.com/pion/rtcp/-/badge.svg",
+        "http_status": "403",
+        "content_type": "text/html; charset=UTF-8",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 403 Forbidden\ndate: Thu, 31 Dec 2026 20:13:59 GMT\ncontent-type: text/html; charset=UTF-8\ncontent-length: 16727\ncache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0\nexpires: Thu, 01 Jan 1970 00:00:01 GMT\nreferrer-policy: same-origin\nx-frame-options: SAMEORIGIN\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nx-content-type-options: nosniff\nset-cookie: __cf_bm=o5iQ1MMbGe3isoz9gfJsLen26V5cJLiuENccABY4Ie8-1798748039.4923363-1.0.1.1-YYQ746XK1OrM13Od9iV0MUfJazyQy0AaC3TaQLI01EOBWzrqV6yI89UpuJKy2FTaznV1TMQmrUitLH8So5OFHMERRa7hwtEuPjDiq9t7pnST5lO3kNIaWnbPafl4izvL; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=sourcegraph.com; Expires=Thu, 31 Dec 2026 20:43:59 GMT\nserver: envoy\ncf-ray: a72bf2aedd3fd0c6-LAX\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ThirdParty/badge.svg.html",
+        "size": 16727,
+        "original_url": "https://sourcegraph.com/github.com/pion/rtcp/-/badge.svg",
+        "source_files": [
+          "ThirdParty/vowifi-go/vendor/github.com/pion/rtcp/README.md"
+        ],
+        "kind": "expanded"
+      }
+    ],
+    "ok": false
+  },
+  {
+    "original_url": "https://sourcegraph.com/github.com/pion/rtp/-/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+    ],
+    "resolved_urls": [
+      "https://sourcegraph.com/github.com/pion/rtp/-/badge.svg"
+    ],
+    "attempts": [
+      {
+        "url": "https://sourcegraph.com/github.com/pion/rtp/-/badge.svg",
+        "effective_url": "https://sourcegraph.com/github.com/pion/rtp/-/badge.svg",
+        "http_status": "403",
+        "content_type": "text/html; charset=UTF-8",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 403 Forbidden\ndate: Thu, 31 Dec 2026 20:14:04 GMT\ncontent-type: text/html; charset=UTF-8\ncontent-length: 16727\ncache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0\nexpires: Thu, 01 Jan 1970 00:00:01 GMT\nreferrer-policy: same-origin\nx-frame-options: SAMEORIGIN\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nx-content-type-options: nosniff\nset-cookie: __cf_bm=7xLQVGg5.4Ggl.upVdP5xVB9ZWu1StSMJmefNqVy7yE-1798748044.4648037-1.0.1.1-zRA3Lbb.5GArcZ22CuhpSWfoP2f_Utk9r.pa0M1TnIaTk9UO7MYF.tI6nTs0b5J6cmGj3Ru9Tu4EBIfiYrrp.ZtXRVR89jyVwsuo9SW7dltzwcs6lQTBWlwGZoe.rtAh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=sourcegraph.com; Expires=Thu, 31 Dec 2026 20:44:04 GMT\nserver: envoy\ncf-ray: a72bf2cded45f018-LAX\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ThirdParty/badge.svg-1798748044.html",
+        "size": 16727,
+        "original_url": "https://sourcegraph.com/github.com/pion/rtp/-/badge.svg",
+        "source_files": [
+          "ThirdParty/vowifi-go/vendor/github.com/pion/rtp/README.md"
+        ],
+        "kind": "expanded"
+      }
+    ],
+    "ok": false
+  },
+  {
+    "original_url": "https://sourcegraph.com/github.com/pion/srtp/-/badge.svg",
+    "sources": [
+      "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+    ],
+    "resolved_urls": [
+      "https://sourcegraph.com/github.com/pion/srtp/-/badge.svg"
+    ],
+    "attempts": [
+      {
+        "url": "https://sourcegraph.com/github.com/pion/srtp/-/badge.svg",
+        "effective_url": "https://sourcegraph.com/github.com/pion/srtp/-/badge.svg",
+        "http_status": "403",
+        "content_type": "text/html; charset=UTF-8",
+        "curl_exit": 0,
+        "curl_stderr": "",
+        "headers": "HTTP/1.1 403 Forbidden\ndate: Thu, 31 Dec 2026 20:14:09 GMT\ncontent-type: text/html; charset=UTF-8\ncontent-length: 16727\ncache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0\nexpires: Thu, 01 Jan 1970 00:00:01 GMT\nreferrer-policy: same-origin\nx-frame-options: SAMEORIGIN\nstrict-transport-security: max-age=31536000; includeSubDomains; preload\nx-content-type-options: nosniff\nset-cookie: __cf_bm=poMNLwyH5ZtywONHijSE1VdURt82reZ0lpcXZofZrP8-1798748049.4462845-1.0.1.1-cyuCIirzuVsj9mLhPoCk7vCGa_tzo.1H14dVLNiV8ypcY0YFxznqohcGag2PXxmU2RORtZjTSKRzV.zG.taM_5lEyib91_2Wy37WaZq1bAQJCRAk0TAG4.xbI0sloogu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=sourcegraph.com; Expires=Thu, 31 Dec 2026 20:44:09 GMT\nserver: envoy\ncf-ray: a72bf2ed0f79cb86-LAX\n\n",
+        "ok": false,
+        "error_body": "/home/user/iDock-Pro-Max-mirror-20270101-040057/external-repair-20270101-041311/files/ThirdParty/badge.svg-1798748049.html",
+        "size": 16727,
+        "original_url": "https://sourcegraph.com/github.com/pion/srtp/-/badge.svg",
+        "source_files": [
+          "ThirdParty/vowifi-go/vendor/github.com/pion/srtp/v3/README.md"
+        ],
+        "kind": "expanded"
+      }
+    ],
+    "ok": false
+  },
+  {
+    "original_url": "https://vowifi-go.invalid/schemas/tracefixture-transcript-v1.json",
+    "sources": [
+      "ThirdParty/vowifi-go/internal/tracefixture/transcript.go"
+    ],
+    "resolved_urls": [
+      "https://vowifi-go.invalid/schemas/tracefixture-transcript-v1.json"
+    ],
+    "attempts": [
+      {
+        "url": "https://vowifi-go.invalid/schemas/tracefixture-transcript-v1.json",
+        "effective_url": "https://vowifi-go.invalid/schemas/tracefixture-transcript-v1.json",
+        "http_status": "000",
+        "content_type": "",
+        "curl_exit": 6,
+        "curl_stderr": "curl: (6) Could not resolve host: vowifi-go.invalid\ncurl: (6) Could not resolve host: vowifi-go.invalid\ncurl: (6) Could not resolve host: vowifi-go.invalid\ncurl: (6) Could not resolve host: vowifi-go.invalid\n",
+        "headers": "",
+        "ok": false,
+        "error": "curl: (6) Could not resolve host: vowifi-go.invalid\ncurl: (6) Could not resolve host: vowifi-go.invalid\ncurl: (6) Could not resolve host: vowifi-go.invalid\ncurl: (6) Could not resolve host: vowifi-go.invalid\n",
+        "original_url": "https://vowifi-go.invalid/schemas/tracefixture-transcript-v1.json",
+        "source_files": [
+          "ThirdParty/vowifi-go/internal/tracefixture/transcript.go"
+        ],
+        "kind": "expanded"
+      }
+    ],
+    "ok": false
+  }
+]

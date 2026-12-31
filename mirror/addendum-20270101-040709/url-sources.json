@@ -1,0 +1,3003 @@
+[
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/assignees{/user}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/branches{/branch}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/collaborators{/collaborator}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/comments{/number}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/comments",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2",
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/31246a2f2037948b3203a633a56856d7bfd83d41/comments",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/83646750874e603ddc5f0c108dd7bad349f3f850",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/85ee45f0d7080f87caa6e8eaf467be2c12e84b12",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/85ee45f0d7080f87caa6e8eaf467be2c12e84b12/comments",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/8afd677c218b8ba2e8d4821b76e90590a60266b6",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/8afd677c218b8ba2e8d4821b76e90590a60266b6/comments",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/b3f704ed69c76426f0d5f7755f4db830273aa8bc/comments",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/c24c889a7e86a63297b3b138c0bcddb502ccd3d5",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/c24c889a7e86a63297b3b138c0bcddb502ccd3d5/comments",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/d1755576f61c1d37584a7a91546b5b1386d3d2f1/comments",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/e40adc0ccc35a5b5a28b4578c04bc720379f0856",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/e40adc0ccc35a5b5a28b4578c04bc720379f0856/comments",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/f787b551f96bcfea6ce2bb3f7af28892c9475f76",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits/f787b551f96bcfea6ce2bb3f7af28892c9475f76/comments",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/commits{/sha}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/compare/{base}...{head}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/.impeccable.md?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/README.md?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/README.md?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/README.md?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/README.zh-CN.md?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/README.zh-CN.md?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/README.zh-CN.md?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FCallOpening%2FREADME.md?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FCallOpening%2Fgreeting.wav?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FCallOpening%2Frecording-notice.wav?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FCellDock.icns?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FInfo.plist?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FInfo.plist?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FInfo.plist?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FLocalization%2Fen.lproj%2FInfoPlist.strings?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FLocalization%2Fen.lproj%2FLocalizable.strings?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FLocalization%2Ffr.lproj%2FInfoPlist.strings?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FLocalization%2Ffr.lproj%2FLocalizable.strings?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FLocalization%2Fja.lproj%2FInfoPlist.strings?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FLocalization%2Fja.lproj%2FLocalizable.strings?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FLocalization%2Fzh-Hans.lproj%2FInfoPlist.strings?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2FLocalization%2Fzh-Hans.lproj%2FLocalizable.strings?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Resources%2Fapp_icon.png?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FAdaptiveGlassStyle.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FAppLanguage.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FAppState.swift?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCellDockApp.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCellDockSettingsView.swift?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCellDockSettingsView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexBridgeSettingsView.swift?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexBridgeSettingsView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexCallArchive.swift?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexCallArchiveView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexConversation.swift?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexOpeningAudio.swift?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexOpeningAudio.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexOpeningPlayback.swift?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexPhoneAgent.swift?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexPhoneBridge.swift?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexPhoneBridge.swift?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexPhoneBridge.swift?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexPhoneBridge.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexRealtimeAudio.swift?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCodexVoiceDiagnostics.swift?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCommunicationRailIcons.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCommunicationUI.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FCommunicationWindowController.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FIDockDesign.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FIDockToolbar.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FLaunchAtLoginController.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FMenuBarHubView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FMessagesWindowView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FModels.swift?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FModemService.swift?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FModulePortabilityPolicy.swift?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FModulePortabilityRuntime.swift?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FModulePortabilitySettingsView.swift?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FModulePortabilitySettingsView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FModuleVoiceRuntime.swift?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FNetworkHelperInstaller.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FNetworkToolsView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FPhoneWindowView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FProxyManagementView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FRecordingsLibraryView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FSIMManagementView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDock%2FSoundSettingsView.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDockNetworkHelper%2Fmain.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Sources%2FCellDockNetworkIPC%2FCellDockNetworkIPC.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Tests%2FCodexCallArchiveSelfTests%2Fmain.swift?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Tests%2FCodexOpeningSelfTests%2Fmain.swift?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Tests%2FCodexPhoneAgentSelfTests%2Fmain.swift?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Tests%2Ftest_codex_phone.py?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Tests%2Ftest_feishu_phone_center.py?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/Tests%2Ftest_module_portability.py?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/docs%2FCODEX_PHONE.zh-CN.md?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/docs%2FIDOCK_PRO_MAX.zh-CN.md?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/docs%2FIDOCK_UI_AUDIT.zh-CN.md?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/docs%2FINSTANT_CALL_OPENING.zh-CN.md?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/docs%2FMAC_IPHONE_AUTO_SWITCH.zh-CN.md?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/integrations%2Ffeishu-phone-center%2FAGENTS.md?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/integrations%2Ffeishu-phone-center%2FREADME.md?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/integrations%2Ffeishu-phone-center%2Fbridge.patch?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Fbuild_app.sh?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Fbuild_app.sh?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Fbuild_codex_local.py?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Fbuild_codex_local.py?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Fbuild_codex_local.py?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Fbuild_codex_local.py?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Fcodex_phone.py?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Fcodex_phone.py?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Fcodex_phone.py?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Fcodex_phone.py?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Ffeishu_phone_center.py?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Finstall_app.sh?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Finstall_feishu_phone_center.py?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Frender_idock_icon.swift?ref=d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Frun_tests.sh?ref=31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Frun_tests.sh?ref=b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/scripts%2Ftest_feishu_phone_center_live.py?ref=141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contents/{+path}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/contributors",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/deployments",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/downloads",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/events",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/forks",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/blobs{/sha}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits/31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2",
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits/83646750874e603ddc5f0c108dd7bad349f3f850",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits/85ee45f0d7080f87caa6e8eaf467be2c12e84b12",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits/8afd677c218b8ba2e8d4821b76e90590a60266b6",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits/b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits/c24c889a7e86a63297b3b138c0bcddb502ccd3d5",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits/d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits/e40adc0ccc35a5b5a28b4578c04bc720379f0856",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits/f787b551f96bcfea6ce2bb3f7af28892c9475f76",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/commits{/sha}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/refs{/sha}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/tags{/sha}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/trees/0c0f1c06fa51045e1a46ba0e382fb59844ccaf96",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/trees/557b1461aa7bd1101734ea10f36683fde995b688",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/trees/6b50fe4fdbbe168ee9c113244a813a7902fa15ad",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/trees/9f280a73d8873db9396852477872d0954857250e",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/trees/c39576684bbddce1258b83401456aa18e73a3cec",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/trees/c4209b8ab9fb96b019b21e69b5340d9dd903a3fe",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/trees/e240b39ff9f222e7c0308946cf8773a46cc11ae2",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/trees/e88cc4be107b37b0f4a25e1bcfaf6bc4d4f399ad",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/trees/f78c2560d35ea19525ff9f7f192259179d43d97d",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/git/trees{/sha}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/hooks",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/1",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/1/comments",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/1/events",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/1/labels{/name}",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/1/reactions",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/1/timeline",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/2",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/2/comments",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/2/events",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/2/labels{/name}",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/2/reactions",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/2/timeline",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/3",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/3/comments",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/3/events",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/3/labels{/name}",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/3/reactions",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/3/timeline",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/4",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/4/comments",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/4/events",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/4/labels{/name}",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/4/reactions",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/4/timeline",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/comments{/number}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/events/31085483310",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/events/31147049843",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/events/31147732351",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/events/31149062001",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues/events{/number}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/issues{/number}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/keys{/key_id}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/labels{/name}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/languages",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/merges",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/milestones{/number}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/notifications{?since,all,participating}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/1",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/1/comments",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/1/commits",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/2",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/2/comments",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/2/commits",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/3",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/3/comments",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/3/commits",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/4",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/4/comments",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/4/commits",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls/comments{/number}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/pulls{/number}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/releases{/id}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/stargazers",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/statuses/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/statuses/31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/statuses/b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/statuses/d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/statuses/{sha}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/subscribers",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/subscription",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/tags",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/teams",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/vicekang/iDock-Pro-Max/{archive_format}{/ref}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/users/vicekang",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/users/vicekang/events{/privacy}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/users/vicekang/followers",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/users/vicekang/following{/other_user}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/users/vicekang/gists{/gist_id}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/users/vicekang/orgs",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/users/vicekang/received_events",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/users/vicekang/repos",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/users/vicekang/starred{/owner}{/repo}",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://api.github.com/users/vicekang/subscriptions",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://avatars.githubusercontent.com/u/32185609?v=4",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://developer.apple.com/videos/play/wwdc2025/310/",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://developer.apple.com/videos/play/wwdc2025/323/",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/guides/realtime-conversations",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/KirisameLonnet/qdc507-macos-serial-driver",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/Whale-518/dji-4g-mod-ipad-network",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/celldock/celldock-for-mac",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/imbbbbb/celldock-for-mac",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/openai/codex/blob/main/codex-rs/core/src/realtime_conversation.rs",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/perry421/CellDock",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max.git",
+    "sources": [
+      "pr-1",
+      "pr-2",
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/Sources%2FCellDock%2FCodexCallArchive.swift",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/Sources%2FCellDock%2FCodexPhoneBridge.swift",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/Tests%2FCodexCallArchiveSelfTests%2Fmain.swift",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/Tests%2Ftest_codex_phone.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/Tests%2Ftest_feishu_phone_center.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/integrations%2Ffeishu-phone-center%2FAGENTS.md",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/integrations%2Ffeishu-phone-center%2FREADME.md",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/integrations%2Ffeishu-phone-center%2Fbridge.patch",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/scripts%2Fbuild_codex_local.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/scripts%2Fcodex_phone.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/scripts%2Ffeishu_phone_center.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/scripts%2Finstall_feishu_phone_center.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/scripts%2Ftest_feishu_phone_center_live.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/README.md",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/README.zh-CN.md",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FCallOpening%2FREADME.md",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FCallOpening%2Fgreeting.wav",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FCallOpening%2Frecording-notice.wav",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FInfo.plist",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexBridgeSettingsView.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexConversation.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexOpeningAudio.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexOpeningPlayback.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexPhoneAgent.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexPhoneBridge.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexRealtimeAudio.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexVoiceDiagnostics.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Tests%2FCodexOpeningSelfTests%2Fmain.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/Tests%2FCodexPhoneAgentSelfTests%2Fmain.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/docs%2FCODEX_PHONE.zh-CN.md",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/docs%2FINSTANT_CALL_OPENING.zh-CN.md",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/scripts%2Fbuild_app.sh",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/scripts%2Fbuild_codex_local.py",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/scripts%2Fcodex_phone.py",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/31246a2f2037948b3203a633a56856d7bfd83d41/scripts%2Frun_tests.sh",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/README.md",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/README.zh-CN.md",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Resources%2FInfo.plist",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FAppState.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FCellDockSettingsView.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FCodexPhoneBridge.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModels.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModemService.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModulePortabilityPolicy.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModulePortabilityRuntime.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModulePortabilitySettingsView.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModuleVoiceRuntime.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Tests%2Ftest_module_portability.py",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/docs%2FMAC_IPHONE_AUTO_SWITCH.zh-CN.md",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/scripts%2Fbuild_codex_local.py",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/scripts%2Fcodex_phone.py",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/b3f704ed69c76426f0d5f7755f4db830273aa8bc/scripts%2Frun_tests.sh",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/codex/idock-liquid-glass/docs/IDOCK_PRO_MAX.zh-CN.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/codex/idock-liquid-glass/docs/IDOCK_UI_AUDIT.zh-CN.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/.impeccable.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/README.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/README.zh-CN.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FCellDock.icns",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FInfo.plist",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fen.lproj%2FInfoPlist.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fen.lproj%2FLocalizable.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Ffr.lproj%2FInfoPlist.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Ffr.lproj%2FLocalizable.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fja.lproj%2FInfoPlist.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fja.lproj%2FLocalizable.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fzh-Hans.lproj%2FInfoPlist.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fzh-Hans.lproj%2FLocalizable.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2Fapp_icon.png",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FAdaptiveGlassStyle.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FAppLanguage.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCellDockApp.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCellDockSettingsView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCodexBridgeSettingsView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCodexCallArchiveView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCodexOpeningAudio.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCodexPhoneBridge.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCommunicationRailIcons.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCommunicationUI.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCommunicationWindowController.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FIDockDesign.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FIDockToolbar.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FLaunchAtLoginController.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FMenuBarHubView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FMessagesWindowView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FModulePortabilitySettingsView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FNetworkHelperInstaller.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FNetworkToolsView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FPhoneWindowView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FProxyManagementView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FRecordingsLibraryView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FSIMManagementView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FSoundSettingsView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDockNetworkHelper%2Fmain.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDockNetworkIPC%2FCellDockNetworkIPC.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/docs%2FIDOCK_PRO_MAX.zh-CN.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/docs%2FIDOCK_UI_AUDIT.zh-CN.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/scripts%2Fbuild_app.sh",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/scripts%2Fbuild_codex_local.py",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/scripts%2Fcodex_phone.py",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/scripts%2Finstall_app.sh",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/blob/d1755576f61c1d37584a7a91546b5b1386d3d2f1/scripts%2Frender_idock_icon.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/commit/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7",
+    "sources": [
+      "pr-3",
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/commit/31246a2f2037948b3203a633a56856d7bfd83d41",
+    "sources": [
+      "pr-2",
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/commit/83646750874e603ddc5f0c108dd7bad349f3f850",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/commit/85ee45f0d7080f87caa6e8eaf467be2c12e84b12",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/commit/8afd677c218b8ba2e8d4821b76e90590a60266b6",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/commit/b3f704ed69c76426f0d5f7755f4db830273aa8bc",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/commit/c24c889a7e86a63297b3b138c0bcddb502ccd3d5",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/commit/d1755576f61c1d37584a7a91546b5b1386d3d2f1",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/commit/e40adc0ccc35a5b5a28b4578c04bc720379f0856",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/commit/f787b551f96bcfea6ce2bb3f7af28892c9475f76",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/1",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/1.diff",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/1.patch",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/2",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/2.diff",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/2.patch",
+    "sources": [
+      "pr-1",
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/3",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/3.diff",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/3.patch",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/4",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/4.diff",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/pull/4.patch",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/Sources%2FCellDock%2FCodexCallArchive.swift",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/Sources%2FCellDock%2FCodexPhoneBridge.swift",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/Tests%2FCodexCallArchiveSelfTests%2Fmain.swift",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/Tests%2Ftest_codex_phone.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/Tests%2Ftest_feishu_phone_center.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/integrations%2Ffeishu-phone-center%2FAGENTS.md",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/integrations%2Ffeishu-phone-center%2FREADME.md",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/integrations%2Ffeishu-phone-center%2Fbridge.patch",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/scripts%2Fbuild_codex_local.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/scripts%2Fcodex_phone.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/scripts%2Ffeishu_phone_center.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/scripts%2Finstall_feishu_phone_center.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7/scripts%2Ftest_feishu_phone_center_live.py",
+    "sources": [
+      "pr-3"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/README.md",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/README.zh-CN.md",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FCallOpening%2FREADME.md",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FCallOpening%2Fgreeting.wav",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FCallOpening%2Frecording-notice.wav",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Resources%2FInfo.plist",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexBridgeSettingsView.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexConversation.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexOpeningAudio.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexOpeningPlayback.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexPhoneAgent.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexPhoneBridge.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexRealtimeAudio.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Sources%2FCellDock%2FCodexVoiceDiagnostics.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Tests%2FCodexOpeningSelfTests%2Fmain.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/Tests%2FCodexPhoneAgentSelfTests%2Fmain.swift",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/docs%2FCODEX_PHONE.zh-CN.md",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/docs%2FINSTANT_CALL_OPENING.zh-CN.md",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/scripts%2Fbuild_app.sh",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/scripts%2Fbuild_codex_local.py",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/scripts%2Fcodex_phone.py",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/31246a2f2037948b3203a633a56856d7bfd83d41/scripts%2Frun_tests.sh",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/README.md",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/README.zh-CN.md",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Resources%2FInfo.plist",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FAppState.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FCellDockSettingsView.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FCodexPhoneBridge.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModels.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModemService.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModulePortabilityPolicy.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModulePortabilityRuntime.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModulePortabilitySettingsView.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Sources%2FCellDock%2FModuleVoiceRuntime.swift",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/Tests%2Ftest_module_portability.py",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/docs%2FMAC_IPHONE_AUTO_SWITCH.zh-CN.md",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/scripts%2Fbuild_codex_local.py",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/scripts%2Fcodex_phone.py",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/b3f704ed69c76426f0d5f7755f4db830273aa8bc/scripts%2Frun_tests.sh",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/.impeccable.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/README.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/README.zh-CN.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FCellDock.icns",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FInfo.plist",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fen.lproj%2FInfoPlist.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fen.lproj%2FLocalizable.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Ffr.lproj%2FInfoPlist.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Ffr.lproj%2FLocalizable.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fja.lproj%2FInfoPlist.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fja.lproj%2FLocalizable.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fzh-Hans.lproj%2FInfoPlist.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2FLocalization%2Fzh-Hans.lproj%2FLocalizable.strings",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Resources%2Fapp_icon.png",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FAdaptiveGlassStyle.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FAppLanguage.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCellDockApp.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCellDockSettingsView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCodexBridgeSettingsView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCodexCallArchiveView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCodexOpeningAudio.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCodexPhoneBridge.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCommunicationRailIcons.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCommunicationUI.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FCommunicationWindowController.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FIDockDesign.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FIDockToolbar.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FLaunchAtLoginController.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FMenuBarHubView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FMessagesWindowView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FModulePortabilitySettingsView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FNetworkHelperInstaller.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FNetworkToolsView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FPhoneWindowView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FProxyManagementView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FRecordingsLibraryView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FSIMManagementView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDock%2FSoundSettingsView.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDockNetworkHelper%2Fmain.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/Sources%2FCellDockNetworkIPC%2FCellDockNetworkIPC.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/docs%2FIDOCK_PRO_MAX.zh-CN.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/docs%2FIDOCK_UI_AUDIT.zh-CN.md",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/scripts%2Fbuild_app.sh",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/scripts%2Fbuild_codex_local.py",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/scripts%2Fcodex_phone.py",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/scripts%2Finstall_app.sh",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/raw/d1755576f61c1d37584a7a91546b5b1386d3d2f1/scripts%2Frender_idock_icon.swift",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://github.com/vicekang/iDock-Pro-Max/releases",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/app-server",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/features/voice",
+    "sources": [
+      "pr-2"
+    ]
+  },
+  {
+    "url": "https://max.codes/latest/",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://support.apple.com/zh-cn/105099",
+    "sources": [
+      "pr-1"
+    ]
+  },
+  {
+    "url": "https://swiftwithmajid.com/2025/07/16/glassifying-custom-swiftui-views/",
+    "sources": [
+      "pr-4"
+    ]
+  },
+  {
+    "url": "https://www.codeedit.app/",
+    "sources": [
+      "pr-4"
+    ]
+  }
+]
