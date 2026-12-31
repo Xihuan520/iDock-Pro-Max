@@ -14,9 +14,9 @@
   "external_urls": 339,
   "attachments_downloaded": 48,
   "attachment_failures": 12,
-  "generated_at": "2026-12-31T20:05:09.237647+00:00",
+  "generated_at": "2026-12-31T20:05:18.541440+00:00",
   "release_tag": "mirror-archive-20270101-040057",
   "release_url": "https://github.com/Xihuan520/iDock-Pro-Max/releases/tag/mirror-archive-20270101-040057",
   "failures": 12,
-  "final_target_sha": null
+  "final_target_sha": "0349fdd525b6c6d7fee76cd58cf6ac49eab74325"
 }

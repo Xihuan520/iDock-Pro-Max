@@ -2,7 +2,7 @@
 
 - 上游仓库：https://github.com/vicekang/iDock-Pro-Max
 - 镜像仓库：https://github.com/Xihuan520/iDock-Pro-Max
-- 归档生成时间：2026-12-31 20:05:09 UTC
+- 归档生成时间：2026-12-31 20:05:18 UTC
 - 上游默认分支：`main`
 - 上游 HEAD：`677b9ac3527db0e0d5a8ba95d6180cb95cc5c958`
 - 镜像归档 Release：https://github.com/Xihuan520/iDock-Pro-Max/releases/tag/mirror-archive-20270101-040057
@@ -63,3 +63,7 @@ git bundle verify <bundle-file>
 ## 许可证
 
 上游许可证：**NOASSERTION**；源码与历史的版权归属原作者，详见上游 `LICENSE`。
+
+## 最终镜像提交
+
+`0349fdd525b6c6d7fee76cd58cf6ac49eab74325`
