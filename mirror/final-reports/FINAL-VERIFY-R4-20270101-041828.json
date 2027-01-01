@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "generated_at": "2026-12-31T20:18:29.556246+00:00",
+  "final_commit": "aedb6ffdd72e72453f8509fe6fa900f480385001",
+  "release_tag": "mirror-archive-20270101-040057",
+  "method": "raw git ls-remote output saved to remote-refs-final.txt; local refs saved to local-refs-final.txt; GitHub release API per_page=100",
+  "remote_ref_count": 20,
+  "local_expected_ref_count": 0,
+  "release_asset_count": 32,
+  "mismatches": [],
+  "checksum": {
+    "returncode": 0,
+    "stdout": "FINAL-CORRECTED-SUMMARY-r3-20270101-041732.md: OK\niDock-Pro-Max-all-refs-final-r3-20270101-041732.bundle: OK\niDock-Pro-Max-source-final-r3-aedb6ffdd72e-20270101-041732.tar.gz: OK\n",
+    "stderr": ""
+  },
+  "bundle_verify": {
+    "returncode": 0,
+    "stdout": "remotes/origin/main\n141d0b4e39e6f10cdb7ea69cd4acd19c0f7908d7 refs/remotes/target/codex/feishu-phone-center\nd1755576f61c1d37584a7a91546b5b1386d3d2f1 refs/remotes/target/codex/idock-liquid-glass\n31246a2f2037948b3203a633a56856d7bfd83d41 refs/remotes/target/codex/instant-call-opening\nb3f704ed69c76426f0d5f7755f4db830273aa8bc refs/remotes/target/codex/iphone-plug-and-play\naedb6ffdd72e72453f8509fe6fa900f480385001 refs/remotes/target/main\n762e19792048adb4bb3eed10a8839fb13b095018 refs/tags/mirror-archive-20270101-040057\n7532691e1de8e4bf8c06c84010c139a61b16769f refs/tags/v0.4.0-codex-preview.1\n6cc50e66c523f732dcd2bd0848ef4722b31be353 refs/tags/v0.4.1-codex-preview.1\n83646750874e603ddc5f0c108dd7bad349f3f850 refs/tags/v0.4.2-codex-preview.1\n85ee45f0d7080f87caa6e8eaf467be2c12e84b12 refs/tags/v0.5.0-idock-preview.1\n8afd677c218b8ba2e8d4821b76e90590a60266b6 refs/tags/v0.5.1-idock-preview.1\nc24c889a7e86a63297b3b138c0bcddb502ccd3d5 refs/tags/v0.5.2-idock-preview.1\nThe bundle records a complete history.\n",
+    "stderr": "/home/user/iDock-Pro-Max-mirror-20270101-040057/archive/iDock-Pro-Max-all-refs-final-r3-20270101-041732.bundle is okay\n"
+  },
+  "r3_archives": {
+    "iDock-Pro-Max-source-final-r3-aedb6ffdd72e-20270101-041732.tar.gz": {
+      "size": 59925886,
+      "sha256": "fe313d4e19762a895e57f64b81c9fe067121e771041e1cd5bb6ad8946b703256"
+    },
+    "iDock-Pro-Max-all-refs-final-r3-20270101-041732.bundle": {
+      "size": 57669622,
+      "sha256": "ffa0587c2605209aa89841be329778d7676ed003d28c1de1e0f2a5743f24a53b"
+    },
+    "FINAL-CORRECTED-SUMMARY-r3-20270101-041732.md": {
+      "size": 1499,
+      "sha256": "3eb7468fa81dfa98c8549452d0c01946a272edd48c98ea2427f24ab5d6dc02be"
+    },
+    "SHA256SUMS-FINAL-R3-20270101-041732.txt": {
+      "size": 365,
+      "sha256": "865b14128081fac84d59a75e485c52958d2b87a94b80a341938f68bb6c3a5320"
+    }
+  },
+  "release_url": "https://github.com/Xihuan520/iDock-Pro-Max/releases/tag/mirror-archive-20270101-040057",
+  "note": "R3 automation's transient truncated ls-remote result is superseded by this deterministic check. No prior asset was deleted."
+}
